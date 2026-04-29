@@ -1,0 +1,3602 @@
+[
+  {
+    "name": "public-apis",
+    "full_name": "public-apis/public-apis",
+    "language": "Python",
+    "stars": 428771,
+    "forks": 46795,
+    "description": "A collective list of free APIs",
+    "created_at": "2016-03-20T23:49:42Z",
+    "url": "https://github.com/public-apis/public-apis"
+  },
+  {
+    "name": "free-programming-books",
+    "full_name": "EbookFoundation/free-programming-books",
+    "language": "Python",
+    "stars": 386959,
+    "forks": 66175,
+    "description": ":books: Freely available programming books",
+    "created_at": "2013-10-11T06:50:37Z",
+    "url": "https://github.com/EbookFoundation/free-programming-books"
+  },
+  {
+    "name": "system-design-primer",
+    "full_name": "donnemartin/system-design-primer",
+    "language": "Python",
+    "stars": 346160,
+    "forks": 55854,
+    "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+    "created_at": "2017-02-26T16:15:28Z",
+    "url": "https://github.com/donnemartin/system-design-primer"
+  },
+  {
+    "name": "awesome-python",
+    "full_name": "vinta/awesome-python",
+    "language": "Python",
+    "stars": 294997,
+    "forks": 27793,
+    "description": "An opinionated list of Python frameworks, libraries, tools, and resources",
+    "created_at": "2014-06-27T21:00:06Z",
+    "url": "https://github.com/vinta/awesome-python"
+  },
+  {
+    "name": "Python",
+    "full_name": "TheAlgorithms/Python",
+    "language": "Python",
+    "stars": 220391,
+    "forks": 50457,
+    "description": "All Algorithms implemented in Python",
+    "created_at": "2016-07-16T09:44:01Z",
+    "url": "https://github.com/TheAlgorithms/Python"
+  },
+  {
+    "name": "AutoGPT",
+    "full_name": "Significant-Gravitas/AutoGPT",
+    "language": "Python",
+    "stars": 183871,
+    "forks": 46235,
+    "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+    "created_at": "2023-03-16T09:21:07Z",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT"
+  },
+  {
+    "name": "stable-diffusion-webui",
+    "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+    "language": "Python",
+    "stars": 162663,
+    "forks": 30293,
+    "description": "Stable Diffusion web UI",
+    "created_at": "2022-08-22T14:05:26Z",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+  },
+  {
+    "name": "transformers",
+    "full_name": "huggingface/transformers",
+    "language": "Python",
+    "stars": 160082,
+    "forks": 33055,
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+    "created_at": "2018-10-29T13:56:00Z",
+    "url": "https://github.com/huggingface/transformers"
+  },
+  {
+    "name": "yt-dlp",
+    "full_name": "yt-dlp/yt-dlp",
+    "language": "Python",
+    "stars": 159476,
+    "forks": 13210,
+    "description": "A feature-rich command-line audio/video downloader",
+    "created_at": "2020-10-26T04:22:55Z",
+    "url": "https://github.com/yt-dlp/yt-dlp"
+  },
+  {
+    "name": "HelloGitHub",
+    "full_name": "521xueweihan/HelloGitHub",
+    "language": "Python",
+    "stars": 153863,
+    "forks": 11740,
+    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+    "created_at": "2016-05-04T06:24:11Z",
+    "url": "https://github.com/521xueweihan/HelloGitHub"
+  },
+  {
+    "name": "langflow",
+    "full_name": "langflow-ai/langflow",
+    "language": "Python",
+    "stars": 147507,
+    "forks": 8871,
+    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+    "created_at": "2023-02-08T22:28:03Z",
+    "url": "https://github.com/langflow-ai/langflow"
+  },
+  {
+    "name": "youtube-dl",
+    "full_name": "ytdl-org/youtube-dl",
+    "language": "Python",
+    "stars": 140159,
+    "forks": 10624,
+    "description": "Command-line program to download videos from YouTube.com and other video sites",
+    "created_at": "2010-10-31T14:35:07Z",
+    "url": "https://github.com/ytdl-org/youtube-dl"
+  },
+  {
+    "name": "langchain",
+    "full_name": "langchain-ai/langchain",
+    "language": "Python",
+    "stars": 135344,
+    "forks": 22375,
+    "description": "The agent engineering platform",
+    "created_at": "2022-10-17T02:58:36Z",
+    "url": "https://github.com/langchain-ai/langchain"
+  },
+  {
+    "name": "open-webui",
+    "full_name": "open-webui/open-webui",
+    "language": "Python",
+    "stars": 134769,
+    "forks": 19154,
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "created_at": "2023-10-06T22:08:27Z",
+    "url": "https://github.com/open-webui/open-webui"
+  },
+  {
+    "name": "skills",
+    "full_name": "anthropics/skills",
+    "language": "Python",
+    "stars": 125922,
+    "forks": 14753,
+    "description": "Public repository for Agent Skills",
+    "created_at": "2025-09-22T15:53:31Z",
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "hermes-agent",
+    "full_name": "NousResearch/hermes-agent",
+    "language": "Python",
+    "stars": 124261,
+    "forks": 18507,
+    "description": "The agent that grows with you",
+    "created_at": "2025-07-22T22:22:28Z",
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "name": "markitdown",
+    "full_name": "microsoft/markitdown",
+    "language": "Python",
+    "stars": 118579,
+    "forks": 7827,
+    "description": "Python tool for converting files and office documents to Markdown.",
+    "created_at": "2024-11-13T19:56:40Z",
+    "url": "https://github.com/microsoft/markitdown"
+  },
+  {
+    "name": "ComfyUI",
+    "full_name": "Comfy-Org/ComfyUI",
+    "language": "Python",
+    "stars": 110569,
+    "forks": 12899,
+    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+    "created_at": "2023-01-17T03:15:56Z",
+    "url": "https://github.com/Comfy-Org/ComfyUI"
+  },
+  {
+    "name": "awesome-llm-apps",
+    "full_name": "Shubhamsaboo/awesome-llm-apps",
+    "language": "Python",
+    "stars": 108011,
+    "forks": 15924,
+    "description": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship.",
+    "created_at": "2024-04-29T05:30:25Z",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+  },
+  {
+    "name": "DeepSeek-V3",
+    "full_name": "deepseek-ai/DeepSeek-V3",
+    "language": "Python",
+    "stars": 103287,
+    "forks": 16715,
+    "description": null,
+    "created_at": "2024-12-26T09:52:40Z",
+    "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+  },
+  {
+    "name": "pytorch",
+    "full_name": "pytorch/pytorch",
+    "language": "Python",
+    "stars": 99523,
+    "forks": 27618,
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "created_at": "2016-08-13T05:26:41Z",
+    "url": "https://github.com/pytorch/pytorch"
+  },
+  {
+    "name": "whisper",
+    "full_name": "openai/whisper",
+    "language": "Python",
+    "stars": 98626,
+    "forks": 12123,
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "created_at": "2022-09-16T20:02:54Z",
+    "url": "https://github.com/openai/whisper"
+  },
+  {
+    "name": "fastapi",
+    "full_name": "fastapi/fastapi",
+    "language": "Python",
+    "stars": 97759,
+    "forks": 9174,
+    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "created_at": "2018-12-08T08:21:47Z",
+    "url": "https://github.com/fastapi/fastapi"
+  },
+  {
+    "name": "thefuck",
+    "full_name": "nvbn/thefuck",
+    "language": "Python",
+    "stars": 96745,
+    "forks": 3933,
+    "description": "Magnificent app which corrects your previous console command.",
+    "created_at": "2015-04-08T15:08:04Z",
+    "url": "https://github.com/nvbn/thefuck"
+  },
+  {
+    "name": "Deep-Live-Cam",
+    "full_name": "hacksider/Deep-Live-Cam",
+    "language": "Python",
+    "stars": 92453,
+    "forks": 13426,
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "created_at": "2023-09-24T13:19:31Z",
+    "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "name": "spec-kit",
+    "full_name": "github/spec-kit",
+    "language": "Python",
+    "stars": 91686,
+    "forks": 7935,
+    "description": "💫 Toolkit to help you get started with Spec-Driven Development",
+    "created_at": "2025-08-21T22:54:31Z",
+    "url": "https://github.com/github/spec-kit"
+  },
+  {
+    "name": "browser-use",
+    "full_name": "browser-use/browser-use",
+    "language": "Python",
+    "stars": 91139,
+    "forks": 10385,
+    "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+    "created_at": "2024-10-31T16:00:56Z",
+    "url": "https://github.com/browser-use/browser-use"
+  },
+  {
+    "name": "django",
+    "full_name": "django/django",
+    "language": "Python",
+    "stars": 87351,
+    "forks": 33855,
+    "description": "The Web framework for perfectionists with deadlines.",
+    "created_at": "2012-04-28T02:47:18Z",
+    "url": "https://github.com/django/django"
+  },
+  {
+    "name": "core",
+    "full_name": "home-assistant/core",
+    "language": "Python",
+    "stars": 86855,
+    "forks": 37393,
+    "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+    "created_at": "2013-09-17T07:29:48Z",
+    "url": "https://github.com/home-assistant/core"
+  },
+  {
+    "name": "manim",
+    "full_name": "3b1b/manim",
+    "language": "Python",
+    "stars": 86392,
+    "forks": 7248,
+    "description": "Animation engine for explanatory math videos",
+    "created_at": "2015-03-22T18:50:58Z",
+    "url": "https://github.com/3b1b/manim"
+  },
+  {
+    "name": "sherlock",
+    "full_name": "sherlock-project/sherlock",
+    "language": "Python",
+    "stars": 82681,
+    "forks": 9636,
+    "description": "Hunt down social media accounts by username across social networks",
+    "created_at": "2018-12-24T14:30:48Z",
+    "url": "https://github.com/sherlock-project/sherlock"
+  },
+  {
+    "name": "devops-exercises",
+    "full_name": "bregman-arie/devops-exercises",
+    "language": "Python",
+    "stars": 82179,
+    "forks": 19309,
+    "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
+    "created_at": "2019-10-03T17:31:21Z",
+    "url": "https://github.com/bregman-arie/devops-exercises"
+  },
+  {
+    "name": "funNLP",
+    "full_name": "fighting41love/funNLP",
+    "language": "Python",
+    "stars": 80362,
+    "forks": 15185,
+    "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具",
+    "created_at": "2018-08-21T11:20:39Z",
+    "url": "https://github.com/fighting41love/funNLP"
+  },
+  {
+    "name": "ragflow",
+    "full_name": "infiniflow/ragflow",
+    "language": "Python",
+    "stars": 79243,
+    "forks": 8977,
+    "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+    "created_at": "2023-12-12T06:13:13Z",
+    "url": "https://github.com/infiniflow/ragflow"
+  },
+  {
+    "name": "vllm",
+    "full_name": "vllm-project/vllm",
+    "language": "Python",
+    "stars": 78571,
+    "forks": 16243,
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "created_at": "2023-02-09T11:23:20Z",
+    "url": "https://github.com/vllm-project/vllm"
+  },
+  {
+    "name": "autoresearch",
+    "full_name": "karpathy/autoresearch",
+    "language": "Python",
+    "stars": 77765,
+    "forks": 11345,
+    "description": "AI agents running research on single-GPU nanochat training automatically",
+    "created_at": "2026-03-06T22:00:43Z",
+    "url": "https://github.com/karpathy/autoresearch"
+  },
+  {
+    "name": "models",
+    "full_name": "tensorflow/models",
+    "language": "Python",
+    "stars": 77665,
+    "forks": 45115,
+    "description": "Models and examples built with TensorFlow",
+    "created_at": "2016-02-05T01:15:20Z",
+    "url": "https://github.com/tensorflow/models"
+  },
+  {
+    "name": "d2l-zh",
+    "full_name": "d2l-ai/d2l-zh",
+    "language": "Python",
+    "stars": 77510,
+    "forks": 12265,
+    "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
+    "created_at": "2017-08-23T04:40:24Z",
+    "url": "https://github.com/d2l-ai/d2l-zh"
+  },
+  {
+    "name": "PayloadsAllTheThings",
+    "full_name": "swisskyrepo/PayloadsAllTheThings",
+    "language": "Python",
+    "stars": 77349,
+    "forks": 16906,
+    "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
+    "created_at": "2016-10-18T07:29:07Z",
+    "url": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+  },
+  {
+    "name": "PaddleOCR",
+    "full_name": "PaddlePaddle/PaddleOCR",
+    "language": "Python",
+    "stars": 76819,
+    "forks": 10340,
+    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+    "created_at": "2020-05-08T10:38:16Z",
+    "url": "https://github.com/PaddlePaddle/PaddleOCR"
+  },
+  {
+    "name": "cpython",
+    "full_name": "python/cpython",
+    "language": "Python",
+    "stars": 72510,
+    "forks": 34511,
+    "description": "The Python programming language",
+    "created_at": "2017-02-10T19:23:51Z",
+    "url": "https://github.com/python/cpython"
+  },
+  {
+    "name": "OpenHands",
+    "full_name": "OpenHands/OpenHands",
+    "language": "Python",
+    "stars": 72344,
+    "forks": 9142,
+    "description": "🙌 OpenHands: AI-Driven Development",
+    "created_at": "2024-03-13T03:33:31Z",
+    "url": "https://github.com/OpenHands/OpenHands"
+  },
+  {
+    "name": "awesome-machine-learning",
+    "full_name": "josephmisiti/awesome-machine-learning",
+    "language": "Python",
+    "stars": 72339,
+    "forks": 15427,
+    "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
+    "created_at": "2014-07-15T19:11:19Z",
+    "url": "https://github.com/josephmisiti/awesome-machine-learning"
+  },
+  {
+    "name": "ui-ux-pro-max-skill",
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "stars": 72130,
+    "forks": 7424,
+    "description": "An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms",
+    "created_at": "2025-11-30T11:36:31Z",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "name": "flask",
+    "full_name": "pallets/flask",
+    "language": "Python",
+    "stars": 71470,
+    "forks": 16825,
+    "description": "The Python micro framework for building web applications.",
+    "created_at": "2010-04-06T11:11:59Z",
+    "url": "https://github.com/pallets/flask"
+  },
+  {
+    "name": "LlamaFactory",
+    "full_name": "hiyouga/LlamaFactory",
+    "language": "Python",
+    "stars": 70759,
+    "forks": 8642,
+    "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+    "created_at": "2023-05-28T10:09:12Z",
+    "url": "https://github.com/hiyouga/LlamaFactory"
+  },
+  {
+    "name": "gpt_academic",
+    "full_name": "binary-husky/gpt_academic",
+    "language": "Python",
+    "stars": 70554,
+    "forks": 8384,
+    "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
+    "created_at": "2023-03-20T09:05:13Z",
+    "url": "https://github.com/binary-husky/gpt_academic"
+  },
+  {
+    "name": "ansible",
+    "full_name": "ansible/ansible",
+    "language": "Python",
+    "stars": 68436,
+    "forks": 24154,
+    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
+    "created_at": "2012-03-06T14:58:02Z",
+    "url": "https://github.com/ansible/ansible"
+  },
+  {
+    "name": "hackingtool",
+    "full_name": "Z4nzu/hackingtool",
+    "language": "Python",
+    "stars": 68349,
+    "forks": 7665,
+    "description": "ALL IN ONE Hacking Tool For Hackers",
+    "created_at": "2020-04-11T09:21:31Z",
+    "url": "https://github.com/Z4nzu/hackingtool"
+  },
+  {
+    "name": "MetaGPT",
+    "full_name": "FoundationAgents/MetaGPT",
+    "language": "Python",
+    "stars": 67542,
+    "forks": 8577,
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "created_at": "2023-06-30T09:04:55Z",
+    "url": "https://github.com/FoundationAgents/MetaGPT"
+  },
+  {
+    "name": "OpenBB",
+    "full_name": "OpenBB-finance/OpenBB",
+    "language": "Python",
+    "stars": 66700,
+    "forks": 6663,
+    "description": "Financial data platform for analysts, quants and AI agents.",
+    "created_at": "2020-12-20T10:46:38Z",
+    "url": "https://github.com/OpenBB-finance/OpenBB"
+  },
+  {
+    "name": "annotated_deep_learning_paper_implementations",
+    "full_name": "labmlai/annotated_deep_learning_paper_implementations",
+    "language": "Python",
+    "stars": 66458,
+    "forks": 6701,
+    "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
+    "created_at": "2020-08-25T02:29:34Z",
+    "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations"
+  },
+  {
+    "name": "gpt4free",
+    "full_name": "xtekky/gpt4free",
+    "language": "Python",
+    "stars": 66134,
+    "forks": 13601,
+    "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
+    "created_at": "2023-03-29T17:00:43Z",
+    "url": "https://github.com/xtekky/gpt4free"
+  },
+  {
+    "name": "scikit-learn",
+    "full_name": "scikit-learn/scikit-learn",
+    "language": "Python",
+    "stars": 65947,
+    "forks": 26980,
+    "description": "scikit-learn: machine learning in Python",
+    "created_at": "2010-08-17T09:43:38Z",
+    "url": "https://github.com/scikit-learn/scikit-learn"
+  },
+  {
+    "name": "localstack",
+    "full_name": "localstack/localstack",
+    "language": "Python",
+    "stars": 64885,
+    "forks": 4701,
+    "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
+    "created_at": "2016-10-25T23:48:03Z",
+    "url": "https://github.com/localstack/localstack"
+  },
+  {
+    "name": "crawl4ai",
+    "full_name": "unclecode/crawl4ai",
+    "language": "Python",
+    "stars": 64761,
+    "forks": 6628,
+    "description": "🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN",
+    "created_at": "2024-05-09T09:48:50Z",
+    "url": "https://github.com/unclecode/crawl4ai"
+  },
+  {
+    "name": "deer-flow",
+    "full_name": "bytedance/deer-flow",
+    "language": "Python",
+    "stars": 64222,
+    "forks": 8427,
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "created_at": "2025-05-07T02:50:19Z",
+    "url": "https://github.com/bytedance/deer-flow"
+  },
+  {
+    "name": "keras",
+    "full_name": "keras-team/keras",
+    "language": "Python",
+    "stars": 64052,
+    "forks": 19763,
+    "description": "Deep Learning for humans",
+    "created_at": "2015-03-28T00:35:42Z",
+    "url": "https://github.com/keras-team/keras"
+  },
+  {
+    "name": "pathway",
+    "full_name": "pathwaycom/pathway",
+    "language": "Python",
+    "stars": 63385,
+    "forks": 1632,
+    "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+    "created_at": "2022-11-27T13:01:14Z",
+    "url": "https://github.com/pathwaycom/pathway"
+  },
+  {
+    "name": "open-interpreter",
+    "full_name": "openinterpreter/open-interpreter",
+    "language": "Python",
+    "stars": 63348,
+    "forks": 5520,
+    "description": "A natural language interface for computers",
+    "created_at": "2023-07-14T07:10:44Z",
+    "url": "https://github.com/openinterpreter/open-interpreter"
+  },
+  {
+    "name": "unsloth",
+    "full_name": "unslothai/unsloth",
+    "language": "Python",
+    "stars": 63255,
+    "forks": 5534,
+    "description": "Web UI for training and running open models like Gemma 4, Qwen3.6, DeepSeek, gpt-oss locally.",
+    "created_at": "2023-11-29T16:50:09Z",
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "name": "30-Days-Of-Python",
+    "full_name": "Asabeneh/30-Days-Of-Python",
+    "language": "Python",
+    "stars": 61829,
+    "forks": 11764,
+    "description": "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+    "created_at": "2019-11-19T17:24:16Z",
+    "url": "https://github.com/Asabeneh/30-Days-Of-Python"
+  },
+  {
+    "name": "MinerU",
+    "full_name": "opendatalab/MinerU",
+    "language": "Python",
+    "stars": 61533,
+    "forks": 5163,
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "created_at": "2024-02-29T08:52:34Z",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "name": "scrapy",
+    "full_name": "scrapy/scrapy",
+    "language": "Python",
+    "stars": 61493,
+    "forks": 11510,
+    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+    "created_at": "2010-02-22T02:01:14Z",
+    "url": "https://github.com/scrapy/scrapy"
+  },
+  {
+    "name": "openpilot",
+    "full_name": "commaai/openpilot",
+    "language": "Python",
+    "stars": 60752,
+    "forks": 10864,
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "created_at": "2016-11-24T01:33:30Z",
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "name": "Real-Time-Voice-Cloning",
+    "full_name": "CorentinJ/Real-Time-Voice-Cloning",
+    "language": "Python",
+    "stars": 59649,
+    "forks": 9404,
+    "description": "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+    "created_at": "2019-05-26T08:56:15Z",
+    "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning"
+  },
+  {
+    "name": "llama",
+    "full_name": "meta-llama/llama",
+    "language": "Python",
+    "stars": 59377,
+    "forks": 9818,
+    "description": "Inference code for Llama models",
+    "created_at": "2023-02-14T09:29:12Z",
+    "url": "https://github.com/meta-llama/llama"
+  },
+  {
+    "name": "docling",
+    "full_name": "docling-project/docling",
+    "language": "Python",
+    "stars": 58777,
+    "forks": 4031,
+    "description": "Get your documents ready for gen AI",
+    "created_at": "2024-07-09T07:50:26Z",
+    "url": "https://github.com/docling-project/docling"
+  },
+  {
+    "name": "MiroFish",
+    "full_name": "666ghj/MiroFish",
+    "language": "Python",
+    "stars": 58195,
+    "forks": 9011,
+    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+    "created_at": "2025-11-26T04:23:02Z",
+    "url": "https://github.com/666ghj/MiroFish"
+  },
+  {
+    "name": "ai-hedge-fund",
+    "full_name": "virattt/ai-hedge-fund",
+    "language": "Python",
+    "stars": 57604,
+    "forks": 10040,
+    "description": "An AI Hedge Fund Team",
+    "created_at": "2024-11-29T16:30:01Z",
+    "url": "https://github.com/virattt/ai-hedge-fund"
+  },
+  {
+    "name": "autogen",
+    "full_name": "microsoft/autogen",
+    "language": "Python",
+    "stars": 57568,
+    "forks": 8677,
+    "description": "A programming framework for agentic AI",
+    "created_at": "2023-08-18T11:43:45Z",
+    "url": "https://github.com/microsoft/autogen"
+  },
+  {
+    "name": "nanoGPT",
+    "full_name": "karpathy/nanoGPT",
+    "language": "Python",
+    "stars": 57323,
+    "forks": 9827,
+    "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+    "created_at": "2022-12-28T00:51:12Z",
+    "url": "https://github.com/karpathy/nanoGPT"
+  },
+  {
+    "name": "yolov5",
+    "full_name": "ultralytics/yolov5",
+    "language": "Python",
+    "stars": 57313,
+    "forks": 17487,
+    "description": "YOLOv5 🚀 in PyTorch > ONNX > CoreML > TFLite",
+    "created_at": "2020-05-18T03:45:11Z",
+    "url": "https://github.com/ultralytics/yolov5"
+  },
+  {
+    "name": "private-gpt",
+    "full_name": "zylon-ai/private-gpt",
+    "language": "Python",
+    "stars": 57205,
+    "forks": 7603,
+    "description": "Interact with your documents using the power of GPT, 100% privately, no data leaks",
+    "created_at": "2023-05-02T09:15:31Z",
+    "url": "https://github.com/zylon-ai/private-gpt"
+  },
+  {
+    "name": "GPT-SoVITS",
+    "full_name": "RVC-Boss/GPT-SoVITS",
+    "language": "Python",
+    "stars": 57044,
+    "forks": 6226,
+    "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+    "created_at": "2024-01-14T18:05:21Z",
+    "url": "https://github.com/RVC-Boss/GPT-SoVITS"
+  },
+  {
+    "name": "awesome-claude-skills",
+    "full_name": "ComposioHQ/awesome-claude-skills",
+    "language": "Python",
+    "stars": 57035,
+    "forks": 6149,
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+    "created_at": "2025-10-17T07:15:01Z",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+  },
+  {
+    "name": "you-get",
+    "full_name": "soimort/you-get",
+    "language": "Python",
+    "stars": 56843,
+    "forks": 9758,
+    "description": ":arrow_double_down: Dumb downloader that scrapes the web",
+    "created_at": "2012-08-20T15:53:36Z",
+    "url": "https://github.com/soimort/you-get"
+  },
+  {
+    "name": "ultralytics",
+    "full_name": "ultralytics/ultralytics",
+    "language": "Python",
+    "stars": 56582,
+    "forks": 10886,
+    "description": "Ultralytics YOLO 🚀",
+    "created_at": "2022-09-11T16:39:45Z",
+    "url": "https://github.com/ultralytics/ultralytics"
+  },
+  {
+    "name": "MoneyPrinterTurbo",
+    "full_name": "harry0703/MoneyPrinterTurbo",
+    "language": "Python",
+    "stars": 56553,
+    "forks": 8133,
+    "description": "利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.",
+    "created_at": "2024-03-11T02:57:34Z",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+  },
+  {
+    "name": "face_recognition",
+    "full_name": "ageitgey/face_recognition",
+    "language": "Python",
+    "stars": 56351,
+    "forks": 13722,
+    "description": "The world's simplest facial recognition api for Python and the command line",
+    "created_at": "2017-03-03T21:52:39Z",
+    "url": "https://github.com/ageitgey/face_recognition"
+  },
+  {
+    "name": "rich",
+    "full_name": "Textualize/rich",
+    "language": "Python",
+    "stars": 56224,
+    "forks": 2124,
+    "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
+    "created_at": "2019-11-10T15:28:09Z",
+    "url": "https://github.com/Textualize/rich"
+  },
+  {
+    "name": "OpenManus",
+    "full_name": "FoundationAgents/OpenManus",
+    "language": "Python",
+    "stars": 55964,
+    "forks": 9752,
+    "description": "No fortress, purely open ground.  OpenManus is Coming.",
+    "created_at": "2025-03-06T14:08:14Z",
+    "url": "https://github.com/FoundationAgents/OpenManus"
+  },
+  {
+    "name": "TrendRadar",
+    "full_name": "sansan0/TrendRadar",
+    "language": "Python",
+    "stars": 55784,
+    "forks": 23927,
+    "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 +  RSS 订阅，支持关键词精准筛选。AI 智能筛选新闻 + AI 翻译 +  AI 分析简报直推手机，也支持接入 MCP 架构，赋能 AI 自然语言对话分析、情感洞察与趋势预测等。支持 Docker ，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送。",
+    "created_at": "2025-04-28T11:42:16Z",
+    "url": "https://github.com/sansan0/TrendRadar"
+  },
+  {
+    "name": "gpt-engineer",
+    "full_name": "AntonOsika/gpt-engineer",
+    "language": "Python",
+    "stars": 55227,
+    "forks": 7321,
+    "description": "CLI platform to experiment with codegen. Precursor to: https://lovable.dev",
+    "created_at": "2023-04-29T12:52:15Z",
+    "url": "https://github.com/AntonOsika/gpt-engineer"
+  },
+  {
+    "name": "faceswap",
+    "full_name": "deepfakes/faceswap",
+    "language": "Python",
+    "stars": 55192,
+    "forks": 13404,
+    "description": "Deepfakes Software For All",
+    "created_at": "2017-12-19T09:44:13Z",
+    "url": "https://github.com/deepfakes/faceswap"
+  },
+  {
+    "name": "TradingAgents",
+    "full_name": "TauricResearch/TradingAgents",
+    "language": "Python",
+    "stars": 54589,
+    "forks": 9902,
+    "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+    "created_at": "2024-12-28T03:31:08Z",
+    "url": "https://github.com/TauricResearch/TradingAgents"
+  },
+  {
+    "name": "mem0",
+    "full_name": "mem0ai/mem0",
+    "language": "Python",
+    "stars": 54380,
+    "forks": 6125,
+    "description": "Universal memory layer for AI Agents",
+    "created_at": "2023-06-20T08:58:36Z",
+    "url": "https://github.com/mem0ai/mem0"
+  },
+  {
+    "name": "n8n-workflows",
+    "full_name": "Zie619/n8n-workflows",
+    "language": "Python",
+    "stars": 54031,
+    "forks": 7065,
+    "description": "all of the workflows of n8n i could find (also from the site itself)",
+    "created_at": "2025-05-14T08:43:59Z",
+    "url": "https://github.com/Zie619/n8n-workflows"
+  },
+  {
+    "name": "requests",
+    "full_name": "psf/requests",
+    "language": "Python",
+    "stars": 53935,
+    "forks": 9882,
+    "description": "A simple, yet elegant, HTTP library.",
+    "created_at": "2011-02-13T18:38:17Z",
+    "url": "https://github.com/psf/requests"
+  },
+  {
+    "name": "nanochat",
+    "full_name": "karpathy/nanochat",
+    "language": "Python",
+    "stars": 52690,
+    "forks": 7049,
+    "description": "The best ChatGPT that $100 can buy.",
+    "created_at": "2025-10-13T13:46:35Z",
+    "url": "https://github.com/karpathy/nanochat"
+  },
+  {
+    "name": "react",
+    "full_name": "facebook/react",
+    "language": "JavaScript",
+    "stars": 244763,
+    "forks": 51002,
+    "description": "The library for web and native user interfaces.",
+    "created_at": "2013-05-24T16:15:54Z",
+    "url": "https://github.com/facebook/react"
+  },
+  {
+    "name": "javascript-algorithms",
+    "full_name": "trekhleb/javascript-algorithms",
+    "language": "JavaScript",
+    "stars": 195897,
+    "forks": 31086,
+    "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+    "created_at": "2018-03-24T07:47:04Z",
+    "url": "https://github.com/trekhleb/javascript-algorithms"
+  },
+  {
+    "name": "everything-claude-code",
+    "full_name": "affaan-m/everything-claude-code",
+    "language": "JavaScript",
+    "stars": 169891,
+    "forks": 26328,
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "created_at": "2026-01-18T00:51:51Z",
+    "url": "https://github.com/affaan-m/everything-claude-code"
+  },
+  {
+    "name": "javascript",
+    "full_name": "airbnb/javascript",
+    "language": "JavaScript",
+    "stars": 148122,
+    "forks": 26705,
+    "description": "JavaScript Style Guide",
+    "created_at": "2012-11-01T23:13:50Z",
+    "url": "https://github.com/airbnb/javascript"
+  },
+  {
+    "name": "next.js",
+    "full_name": "vercel/next.js",
+    "language": "JavaScript",
+    "stars": 139216,
+    "forks": 30994,
+    "description": "The React Framework",
+    "created_at": "2016-10-05T23:32:51Z",
+    "url": "https://github.com/vercel/next.js"
+  },
+  {
+    "name": "30-seconds-of-code",
+    "full_name": "Chalarangelo/30-seconds-of-code",
+    "language": "JavaScript",
+    "stars": 127622,
+    "forks": 12481,
+    "description": "Coding articles to level up your development skills",
+    "created_at": "2017-11-29T17:35:03Z",
+    "url": "https://github.com/Chalarangelo/30-seconds-of-code"
+  },
+  {
+    "name": "node",
+    "full_name": "nodejs/node",
+    "language": "JavaScript",
+    "stars": 116977,
+    "forks": 35459,
+    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "created_at": "2014-11-26T19:57:11Z",
+    "url": "https://github.com/nodejs/node"
+  },
+  {
+    "name": "three.js",
+    "full_name": "mrdoob/three.js",
+    "language": "JavaScript",
+    "stars": 112237,
+    "forks": 36357,
+    "description": "JavaScript 3D Library.",
+    "created_at": "2010-03-23T18:58:01Z",
+    "url": "https://github.com/mrdoob/three.js"
+  },
+  {
+    "name": "axios",
+    "full_name": "axios/axios",
+    "language": "JavaScript",
+    "stars": 109031,
+    "forks": 11661,
+    "description": "Promise based HTTP client for the browser and node.js",
+    "created_at": "2014-08-18T22:30:27Z",
+    "url": "https://github.com/axios/axios"
+  },
+  {
+    "name": "create-react-app",
+    "full_name": "facebook/create-react-app",
+    "language": "JavaScript",
+    "stars": 103465,
+    "forks": 27078,
+    "description": "Set up a modern web app by running one command.",
+    "created_at": "2016-07-17T14:55:11Z",
+    "url": "https://github.com/facebook/create-react-app"
+  },
+  {
+    "name": "material-ui",
+    "full_name": "mui/material-ui",
+    "language": "JavaScript",
+    "stars": 98256,
+    "forks": 32650,
+    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+    "created_at": "2014-08-18T19:11:54Z",
+    "url": "https://github.com/mui/material-ui"
+  },
+  {
+    "name": "Web-Dev-For-Beginners",
+    "full_name": "microsoft/Web-Dev-For-Beginners",
+    "language": "JavaScript",
+    "stars": 95697,
+    "forks": 15425,
+    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+    "created_at": "2020-11-10T02:44:00Z",
+    "url": "https://github.com/microsoft/Web-Dev-For-Beginners"
+  },
+  {
+    "name": "clean-code-javascript",
+    "full_name": "ryanmcdermott/clean-code-javascript",
+    "language": "JavaScript",
+    "stars": 94296,
+    "forks": 12469,
+    "description": "Clean Code concepts adapted for JavaScript",
+    "created_at": "2016-11-25T22:25:41Z",
+    "url": "https://github.com/ryanmcdermott/clean-code-javascript"
+  },
+  {
+    "name": "svelte",
+    "full_name": "sveltejs/svelte",
+    "language": "JavaScript",
+    "stars": 86447,
+    "forks": 4900,
+    "description": "web development for the rest of us",
+    "created_at": "2016-11-20T18:13:05Z",
+    "url": "https://github.com/sveltejs/svelte"
+  },
+  {
+    "name": "uptime-kuma",
+    "full_name": "louislam/uptime-kuma",
+    "language": "JavaScript",
+    "stars": 86039,
+    "forks": 7745,
+    "description": "A fancy self-hosted monitoring tool",
+    "created_at": "2021-07-03T01:02:42Z",
+    "url": "https://github.com/louislam/uptime-kuma"
+  },
+  {
+    "name": "github-readme-stats",
+    "full_name": "anuraghazra/github-readme-stats",
+    "language": "JavaScript",
+    "stars": 79188,
+    "forks": 32665,
+    "description": ":zap: Dynamically generated stats for your github readmes",
+    "created_at": "2020-07-09T10:34:22Z",
+    "url": "https://github.com/anuraghazra/github-readme-stats"
+  },
+  {
+    "name": "Font-Awesome",
+    "full_name": "FortAwesome/Font-Awesome",
+    "language": "JavaScript",
+    "stars": 76525,
+    "forks": 12217,
+    "description": "The iconic SVG, font, and CSS toolkit",
+    "created_at": "2012-02-17T14:19:43Z",
+    "url": "https://github.com/FortAwesome/Font-Awesome"
+  },
+  {
+    "name": "json-server",
+    "full_name": "typicode/json-server",
+    "language": "JavaScript",
+    "stars": 75575,
+    "forks": 7284,
+    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
+    "created_at": "2013-11-27T13:21:13Z",
+    "url": "https://github.com/typicode/json-server"
+  },
+  {
+    "name": "reveal.js",
+    "full_name": "hakimel/reveal.js",
+    "language": "JavaScript",
+    "stars": 71092,
+    "forks": 16805,
+    "description": "The HTML Presentation Framework",
+    "created_at": "2011-06-07T18:54:22Z",
+    "url": "https://github.com/hakimel/reveal.js"
+  },
+  {
+    "name": "express",
+    "full_name": "expressjs/express",
+    "language": "JavaScript",
+    "stars": 68980,
+    "forks": 23198,
+    "description": "Fast, unopinionated, minimalist web framework for node.",
+    "created_at": "2009-06-26T18:56:01Z",
+    "url": "https://github.com/expressjs/express"
+  },
+  {
+    "name": "anime",
+    "full_name": "juliangarnier/anime",
+    "language": "JavaScript",
+    "stars": 67566,
+    "forks": 4536,
+    "description": "JavaScript animation engine",
+    "created_at": "2016-03-13T21:37:45Z",
+    "url": "https://github.com/juliangarnier/anime"
+  },
+  {
+    "name": "Chart.js",
+    "full_name": "chartjs/Chart.js",
+    "language": "JavaScript",
+    "stars": 67397,
+    "forks": 11954,
+    "description": "Simple HTML5 Charts using the <canvas> tag",
+    "created_at": "2013-03-17T23:56:36Z",
+    "url": "https://github.com/chartjs/Chart.js"
+  },
+  {
+    "name": "33-js-concepts",
+    "full_name": "leonardomso/33-js-concepts",
+    "language": "JavaScript",
+    "stars": 66350,
+    "forks": 9194,
+    "description": "📜 33 JavaScript concepts every developer should know.",
+    "created_at": "2018-09-04T13:27:04Z",
+    "url": "https://github.com/leonardomso/33-js-concepts"
+  },
+  {
+    "name": "webpack",
+    "full_name": "webpack/webpack",
+    "language": "JavaScript",
+    "stars": 65780,
+    "forks": 9360,
+    "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
+    "created_at": "2012-03-10T10:08:14Z",
+    "url": "https://github.com/webpack/webpack"
+  },
+  {
+    "name": "uBlock",
+    "full_name": "gorhill/uBlock",
+    "language": "JavaScript",
+    "stars": 63895,
+    "forks": 4069,
+    "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+    "created_at": "2015-04-01T17:51:11Z",
+    "url": "https://github.com/gorhill/uBlock"
+  },
+  {
+    "name": "resume.github.com",
+    "full_name": "resume/resume.github.com",
+    "language": "JavaScript",
+    "stars": 62835,
+    "forks": 1369,
+    "description": "Resumes generated using the GitHub informations",
+    "created_at": "2011-02-06T13:39:55Z",
+    "url": "https://github.com/resume/resume.github.com"
+  },
+  {
+    "name": "lodash",
+    "full_name": "lodash/lodash",
+    "language": "JavaScript",
+    "stars": 61263,
+    "forks": 7153,
+    "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
+    "created_at": "2012-04-07T04:11:46Z",
+    "url": "https://github.com/lodash/lodash"
+  },
+  {
+    "name": "atom",
+    "full_name": "atom/atom",
+    "language": "JavaScript",
+    "stars": 60833,
+    "forks": 17234,
+    "description": ":atom: The hackable text editor",
+    "created_at": "2012-01-20T18:18:21Z",
+    "url": "https://github.com/atom/atom"
+  },
+  {
+    "name": "drawio-desktop",
+    "full_name": "jgraph/drawio-desktop",
+    "language": "JavaScript",
+    "stars": 60779,
+    "forks": 5661,
+    "description": "Official electron build of draw.io",
+    "created_at": "2017-05-25T20:58:42Z",
+    "url": "https://github.com/jgraph/drawio-desktop"
+  },
+  {
+    "name": "markdown-here",
+    "full_name": "adam-p/markdown-here",
+    "language": "JavaScript",
+    "stars": 60183,
+    "forks": 11081,
+    "description": "Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.",
+    "created_at": "2012-05-13T03:27:22Z",
+    "url": "https://github.com/adam-p/markdown-here"
+  },
+  {
+    "name": "jquery",
+    "full_name": "jquery/jquery",
+    "language": "JavaScript",
+    "stars": 59837,
+    "forks": 20455,
+    "description": "jQuery JavaScript Library",
+    "created_at": "2009-04-03T15:20:14Z",
+    "url": "https://github.com/jquery/jquery"
+  },
+  {
+    "name": "anything-llm",
+    "full_name": "Mintplex-Labs/anything-llm",
+    "language": "JavaScript",
+    "stars": 59216,
+    "forks": 6393,
+    "description": "The all-in-one AI productivity accelerator. On device and privacy first with no annoying setup or configuration.",
+    "created_at": "2023-06-04T02:29:14Z",
+    "url": "https://github.com/Mintplex-Labs/anything-llm"
+  },
+  {
+    "name": "angular.js",
+    "full_name": "angular/angular.js",
+    "language": "JavaScript",
+    "stars": 58691,
+    "forks": 27152,
+    "description": "AngularJS - HTML enhanced for web apps!",
+    "created_at": "2010-01-06T00:34:37Z",
+    "url": "https://github.com/angular/angular.js"
+  },
+  {
+    "name": "get-shit-done",
+    "full_name": "gsd-build/get-shit-done",
+    "language": "JavaScript",
+    "stars": 58643,
+    "forks": 4965,
+    "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+    "created_at": "2025-12-14T14:17:12Z",
+    "url": "https://github.com/gsd-build/get-shit-done"
+  },
+  {
+    "name": "html5-boilerplate",
+    "full_name": "h5bp/html5-boilerplate",
+    "language": "JavaScript",
+    "stars": 57437,
+    "forks": 12309,
+    "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites.",
+    "created_at": "2010-01-24T18:03:24Z",
+    "url": "https://github.com/h5bp/html5-boilerplate"
+  },
+  {
+    "name": "DeepLearning-500-questions",
+    "full_name": "scutan90/DeepLearning-500-questions",
+    "language": "JavaScript",
+    "stars": 57354,
+    "forks": 15958,
+    "description": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系scutjy2015@163.com                     版权所有，违权必究       Tan 2018.06",
+    "created_at": "2018-06-27T06:36:45Z",
+    "url": "https://github.com/scutan90/DeepLearning-500-questions"
+  },
+  {
+    "name": "gatsby",
+    "full_name": "gatsbyjs/gatsby",
+    "language": "JavaScript",
+    "stars": 55950,
+    "forks": 10206,
+    "description": "React-based framework with performance, scalability, and security built in.",
+    "created_at": "2015-05-21T22:43:05Z",
+    "url": "https://github.com/gatsbyjs/gatsby"
+  },
+  {
+    "name": "leetcode",
+    "full_name": "azl397985856/leetcode",
+    "language": "JavaScript",
+    "stars": 55788,
+    "forks": 9429,
+    "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)",
+    "created_at": "2018-03-30T09:13:51Z",
+    "url": "https://github.com/azl397985856/leetcode"
+  },
+  {
+    "name": "marktext",
+    "full_name": "marktext/marktext",
+    "language": "JavaScript",
+    "stars": 55647,
+    "forks": 4156,
+    "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
+    "created_at": "2017-11-12T16:05:25Z",
+    "url": "https://github.com/marktext/marktext"
+  },
+  {
+    "name": "pdf.js",
+    "full_name": "mozilla/pdf.js",
+    "language": "JavaScript",
+    "stars": 53210,
+    "forks": 10600,
+    "description": "PDF Reader in JavaScript",
+    "created_at": "2011-04-26T06:32:03Z",
+    "url": "https://github.com/mozilla/pdf.js"
+  },
+  {
+    "name": "Ghost",
+    "full_name": "TryGhost/Ghost",
+    "language": "JavaScript",
+    "stars": 52703,
+    "forks": 11518,
+    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+    "created_at": "2013-05-04T11:09:13Z",
+    "url": "https://github.com/TryGhost/Ghost"
+  },
+  {
+    "name": "prettier",
+    "full_name": "prettier/prettier",
+    "language": "JavaScript",
+    "stars": 51830,
+    "forks": 4705,
+    "description": "Prettier is an opinionated code formatter.",
+    "created_at": "2016-11-29T17:13:37Z",
+    "url": "https://github.com/prettier/prettier"
+  },
+  {
+    "name": "Motrix",
+    "full_name": "agalwood/Motrix",
+    "language": "JavaScript",
+    "stars": 51551,
+    "forks": 4867,
+    "description": "A full-featured download manager.",
+    "created_at": "2018-12-18T11:45:05Z",
+    "url": "https://github.com/agalwood/Motrix"
+  },
+  {
+    "name": "chinese-poetry",
+    "full_name": "chinese-poetry/chinese-poetry",
+    "language": "JavaScript",
+    "stars": 51357,
+    "forks": 10362,
+    "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。 欢迎参加飞书AI先锋诗活动  https://bytedance.aiforce.cloud/app/app_4jvnd48x7khm1",
+    "created_at": "2016-09-02T03:32:25Z",
+    "url": "https://github.com/chinese-poetry/chinese-poetry"
+  },
+  {
+    "name": "Semantic-UI",
+    "full_name": "Semantic-Org/Semantic-UI",
+    "language": "JavaScript",
+    "stars": 51101,
+    "forks": 4882,
+    "description": "Semantic is a UI component framework based around useful principles from natural language.",
+    "created_at": "2013-04-08T23:32:04Z",
+    "url": "https://github.com/Semantic-Org/Semantic-UI"
+  },
+  {
+    "name": "hiring-without-whiteboards",
+    "full_name": "poteto/hiring-without-whiteboards",
+    "language": "JavaScript",
+    "stars": 50584,
+    "forks": 3885,
+    "description": "⭐️  Companies that don't have a broken hiring process",
+    "created_at": "2017-03-15T05:09:01Z",
+    "url": "https://github.com/poteto/hiring-without-whiteboards"
+  },
+  {
+    "name": "hacker-scripts",
+    "full_name": "NARKOZ/hacker-scripts",
+    "language": "JavaScript",
+    "stars": 49467,
+    "forks": 6646,
+    "description": "Based on a true story",
+    "created_at": "2015-11-21T19:05:09Z",
+    "url": "https://github.com/NARKOZ/hacker-scripts"
+  },
+  {
+    "name": "dayjs",
+    "full_name": "iamkun/dayjs",
+    "language": "JavaScript",
+    "stars": 48628,
+    "forks": 2428,
+    "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
+    "created_at": "2018-04-10T09:26:44Z",
+    "url": "https://github.com/iamkun/dayjs"
+  },
+  {
+    "name": "algorithm-visualizer",
+    "full_name": "algorithm-visualizer/algorithm-visualizer",
+    "language": "JavaScript",
+    "stars": 48514,
+    "forks": 7589,
+    "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
+    "created_at": "2016-05-15T00:27:45Z",
+    "url": "https://github.com/algorithm-visualizer/algorithm-visualizer"
+  },
+  {
+    "name": "moment",
+    "full_name": "moment/moment",
+    "language": "JavaScript",
+    "stars": 47986,
+    "forks": 7001,
+    "description": "Parse, validate, manipulate, and display dates in javascript.",
+    "created_at": "2011-03-01T02:46:06Z",
+    "url": "https://github.com/moment/moment"
+  },
+  {
+    "name": "htmx",
+    "full_name": "bigskysoftware/htmx",
+    "language": "JavaScript",
+    "stars": 47914,
+    "forks": 1588,
+    "description": "</> htmx - high power tools for HTML",
+    "created_at": "2020-04-13T16:17:51Z",
+    "url": "https://github.com/bigskysoftware/htmx"
+  },
+  {
+    "name": "react",
+    "full_name": "typescript-cheatsheets/react",
+    "language": "JavaScript",
+    "stars": 47040,
+    "forks": 4295,
+    "description": "Cheatsheets for experienced React developers getting started with TypeScript",
+    "created_at": "2018-06-02T04:08:16Z",
+    "url": "https://github.com/typescript-cheatsheets/react"
+  },
+  {
+    "name": "serverless",
+    "full_name": "serverless/serverless",
+    "language": "JavaScript",
+    "stars": 46920,
+    "forks": 5736,
+    "description": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.",
+    "created_at": "2015-04-21T03:48:40Z",
+    "url": "https://github.com/serverless/serverless"
+  },
+  {
+    "name": "30-Days-Of-JavaScript",
+    "full_name": "Asabeneh/30-Days-Of-JavaScript",
+    "language": "JavaScript",
+    "stars": 46283,
+    "forks": 10445,
+    "description": "30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+    "created_at": "2019-12-23T14:07:40Z",
+    "url": "https://github.com/Asabeneh/30-Days-Of-JavaScript"
+  },
+  {
+    "name": "BMAD-METHOD",
+    "full_name": "bmad-code-org/BMAD-METHOD",
+    "language": "JavaScript",
+    "stars": 45968,
+    "forks": 5430,
+    "description": "Breakthrough Method for Agile Ai Driven Development",
+    "created_at": "2025-04-13T14:54:25Z",
+    "url": "https://github.com/bmad-code-org/BMAD-METHOD"
+  },
+  {
+    "name": "monaco-editor",
+    "full_name": "microsoft/monaco-editor",
+    "language": "JavaScript",
+    "stars": 45927,
+    "forks": 4055,
+    "description": "A browser based code editor",
+    "created_at": "2016-06-07T16:56:31Z",
+    "url": "https://github.com/microsoft/monaco-editor"
+  },
+  {
+    "name": "awesome-cheatsheets",
+    "full_name": "LeCoupa/awesome-cheatsheets",
+    "language": "JavaScript",
+    "stars": 45730,
+    "forks": 6685,
+    "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+    "created_at": "2017-11-09T02:47:15Z",
+    "url": "https://github.com/LeCoupa/awesome-cheatsheets"
+  },
+  {
+    "name": "zx",
+    "full_name": "google/zx",
+    "language": "JavaScript",
+    "stars": 45440,
+    "forks": 1259,
+    "description": "A tool for writing better scripts",
+    "created_at": "2021-05-05T05:50:01Z",
+    "url": "https://github.com/google/zx"
+  },
+  {
+    "name": "Leaflet",
+    "full_name": "Leaflet/Leaflet",
+    "language": "JavaScript",
+    "stars": 44936,
+    "forks": 6119,
+    "description": "🍃 JavaScript library for mobile-friendly interactive maps 🇺🇦",
+    "created_at": "2010-09-22T16:57:44Z",
+    "url": "https://github.com/Leaflet/Leaflet"
+  },
+  {
+    "name": "meteor",
+    "full_name": "meteor/meteor",
+    "language": "JavaScript",
+    "stars": 44766,
+    "forks": 5254,
+    "description": "Meteor, the JavaScript App Platform",
+    "created_at": "2012-01-19T01:58:17Z",
+    "url": "https://github.com/meteor/meteor"
+  },
+  {
+    "name": "edex-ui",
+    "full_name": "GitSquared/edex-ui",
+    "language": "JavaScript",
+    "stars": 44726,
+    "forks": 3097,
+    "description": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.",
+    "created_at": "2017-01-28T09:35:02Z",
+    "url": "https://github.com/GitSquared/edex-ui"
+  },
+  {
+    "name": "reactjs-interview-questions",
+    "full_name": "sudheerj/reactjs-interview-questions",
+    "language": "JavaScript",
+    "stars": 44537,
+    "forks": 10354,
+    "description": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+    "created_at": "2018-05-31T17:17:01Z",
+    "url": "https://github.com/sudheerj/reactjs-interview-questions"
+  },
+  {
+    "name": "parcel",
+    "full_name": "parcel-bundler/parcel",
+    "language": "JavaScript",
+    "stars": 44032,
+    "forks": 2274,
+    "description": "The zero configuration build tool for the web. 📦🚀",
+    "created_at": "2017-08-07T16:36:47Z",
+    "url": "https://github.com/parcel-bundler/parcel"
+  },
+  {
+    "name": "EasySpider",
+    "full_name": "NaiboWang/EasySpider",
+    "language": "JavaScript",
+    "stars": 43741,
+    "forks": 5324,
+    "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+    "created_at": "2020-07-18T02:41:27Z",
+    "url": "https://github.com/NaiboWang/EasySpider"
+  },
+  {
+    "name": "bruno",
+    "full_name": "usebruno/bruno",
+    "language": "JavaScript",
+    "stars": 43367,
+    "forks": 2364,
+    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+    "created_at": "2022-09-27T20:51:45Z",
+    "url": "https://github.com/usebruno/bruno"
+  },
+  {
+    "name": "pm2",
+    "full_name": "Unitech/pm2",
+    "language": "JavaScript",
+    "stars": 43103,
+    "forks": 2716,
+    "description": "Node.js Production Process Manager with a built-in Load Balancer.",
+    "created_at": "2013-05-21T03:25:25Z",
+    "url": "https://github.com/Unitech/pm2"
+  },
+  {
+    "name": "swiper",
+    "full_name": "nolimits4web/swiper",
+    "language": "JavaScript",
+    "stars": 41837,
+    "forks": 9678,
+    "description": "Most modern mobile touch slider with hardware accelerated transitions",
+    "created_at": "2012-03-14T19:11:45Z",
+    "url": "https://github.com/nolimits4web/swiper"
+  },
+  {
+    "name": "desktop",
+    "full_name": "zen-browser/desktop",
+    "language": "JavaScript",
+    "stars": 41724,
+    "forks": 1473,
+    "description": "Welcome to a calmer internet",
+    "created_at": "2024-03-28T00:05:55Z",
+    "url": "https://github.com/zen-browser/desktop"
+  },
+  {
+    "name": "yarn",
+    "full_name": "yarnpkg/yarn",
+    "language": "JavaScript",
+    "stars": 41511,
+    "forks": 2732,
+    "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry",
+    "created_at": "2016-01-19T17:39:16Z",
+    "url": "https://github.com/yarnpkg/yarn"
+  },
+  {
+    "name": "nw.js",
+    "full_name": "nwjs/nw.js",
+    "language": "JavaScript",
+    "stars": 41243,
+    "forks": 3860,
+    "description": "Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.",
+    "created_at": "2012-01-04T06:21:10Z",
+    "url": "https://github.com/nwjs/nw.js"
+  },
+  {
+    "name": "career-ops",
+    "full_name": "santifer/career-ops",
+    "language": "JavaScript",
+    "stars": 40859,
+    "forks": 8463,
+    "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing.",
+    "created_at": "2026-04-04T18:21:18Z",
+    "url": "https://github.com/santifer/career-ops"
+  },
+  {
+    "name": "puter",
+    "full_name": "HeyPuter/puter",
+    "language": "JavaScript",
+    "stars": 40756,
+    "forks": 3694,
+    "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
+    "created_at": "2024-03-03T01:44:32Z",
+    "url": "https://github.com/HeyPuter/puter"
+  },
+  {
+    "name": "Awesome-Design-Tools",
+    "full_name": "goabstract/Awesome-Design-Tools",
+    "language": "JavaScript",
+    "stars": 39770,
+    "forks": 2238,
+    "description": "The best design tools and plugins for everything 👉",
+    "created_at": "2019-02-12T13:55:30Z",
+    "url": "https://github.com/goabstract/Awesome-Design-Tools"
+  },
+  {
+    "name": "video.js",
+    "full_name": "videojs/video.js",
+    "language": "JavaScript",
+    "stars": 39716,
+    "forks": 7501,
+    "description": "Video.js - open source HTML5 video player",
+    "created_at": "2010-05-14T18:45:10Z",
+    "url": "https://github.com/videojs/video.js"
+  },
+  {
+    "name": "phaser",
+    "full_name": "phaserjs/phaser",
+    "language": "JavaScript",
+    "stars": 39527,
+    "forks": 7137,
+    "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+    "created_at": "2013-04-12T12:27:51Z",
+    "url": "https://github.com/phaserjs/phaser"
+  },
+  {
+    "name": "materialize",
+    "full_name": "Dogfalo/materialize",
+    "language": "JavaScript",
+    "stars": 38924,
+    "forks": 4646,
+    "description": "Materialize, a CSS Framework based on Material Design",
+    "created_at": "2014-09-12T19:35:38Z",
+    "url": "https://github.com/Dogfalo/materialize"
+  },
+  {
+    "name": "react-bits",
+    "full_name": "DavidHDev/react-bits",
+    "language": "JavaScript",
+    "stars": 38741,
+    "forks": 1736,
+    "description": "An open source collection of animated, interactive & fully customizable React components for building memorable websites.",
+    "created_at": "2024-08-06T06:54:54Z",
+    "url": "https://github.com/DavidHDev/react-bits"
+  },
+  {
+    "name": "preact",
+    "full_name": "preactjs/preact",
+    "language": "JavaScript",
+    "stars": 38585,
+    "forks": 2031,
+    "description": "⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.",
+    "created_at": "2015-09-11T02:40:18Z",
+    "url": "https://github.com/preactjs/preact"
+  },
+  {
+    "name": "impress.js",
+    "full_name": "impress/impress.js",
+    "language": "JavaScript",
+    "stars": 38225,
+    "forks": 6607,
+    "description": "It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.",
+    "created_at": "2011-12-28T22:23:19Z",
+    "url": "https://github.com/impress/impress.js"
+  },
+  {
+    "name": "tesseract.js",
+    "full_name": "naptha/tesseract.js",
+    "language": "JavaScript",
+    "stars": 38039,
+    "forks": 2366,
+    "description": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥",
+    "created_at": "2015-06-24T02:49:52Z",
+    "url": "https://github.com/naptha/tesseract.js"
+  },
+  {
+    "name": "ToolJet",
+    "full_name": "ToolJet/ToolJet",
+    "language": "JavaScript",
+    "stars": 37814,
+    "forks": 5033,
+    "description": "ToolJet is the open-source foundation of ToolJet AI - the enterprise app generation platform for building internal tools, dashboard, business applications, workflows and AI agents 🚀",
+    "created_at": "2021-03-30T08:51:34Z",
+    "url": "https://github.com/ToolJet/ToolJet"
+  },
+  {
+    "name": "wtfjs",
+    "full_name": "denysdovhan/wtfjs",
+    "language": "JavaScript",
+    "stars": 37628,
+    "forks": 2695,
+    "description": "🤪 A list of funny and tricky JavaScript examples",
+    "created_at": "2017-07-14T15:42:12Z",
+    "url": "https://github.com/denysdovhan/wtfjs"
+  },
+  {
+    "name": "drawdb",
+    "full_name": "drawdb-io/drawdb",
+    "language": "JavaScript",
+    "stars": 37128,
+    "forks": 3005,
+    "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+    "created_at": "2023-07-16T17:09:20Z",
+    "url": "https://github.com/drawdb-io/drawdb"
+  },
+  {
+    "name": "marked",
+    "full_name": "markedjs/marked",
+    "language": "JavaScript",
+    "stars": 36774,
+    "forks": 3524,
+    "description": "A markdown parser and compiler. Built for speed.",
+    "created_at": "2011-07-24T13:15:51Z",
+    "url": "https://github.com/markedjs/marked"
+  },
+  {
+    "name": "fastify",
+    "full_name": "fastify/fastify",
+    "language": "JavaScript",
+    "stars": 36140,
+    "forks": 2670,
+    "description": "Fast and low overhead web framework, for Node.js",
+    "created_at": "2016-09-28T19:10:14Z",
+    "url": "https://github.com/fastify/fastify"
+  },
+  {
+    "name": "carbon",
+    "full_name": "carbon-app/carbon",
+    "language": "JavaScript",
+    "stars": 36029,
+    "forks": 1976,
+    "description": ":black_heart: Create and share beautiful images of your source code",
+    "created_at": "2017-06-16T02:50:28Z",
+    "url": "https://github.com/carbon-app/carbon"
+  },
+  {
+    "name": "koa",
+    "full_name": "koajs/koa",
+    "language": "JavaScript",
+    "stars": 35710,
+    "forks": 3215,
+    "description": "Expressive middleware for node.js using ES2017 async functions",
+    "created_at": "2013-07-20T18:53:45Z",
+    "url": "https://github.com/koajs/koa"
+  },
+  {
+    "name": "awesome-react-native",
+    "full_name": "jondot/awesome-react-native",
+    "language": "JavaScript",
+    "stars": 35672,
+    "forks": 4025,
+    "description": "Awesome React Native components, news, tools, and learning material!",
+    "created_at": "2015-03-26T19:58:06Z",
+    "url": "https://github.com/jondot/awesome-react-native"
+  },
+  {
+    "name": "fullPage.js",
+    "full_name": "alvarotrigo/fullPage.js",
+    "language": "JavaScript",
+    "stars": 35456,
+    "forks": 7150,
+    "description": "fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple",
+    "created_at": "2013-09-20T11:58:29Z",
+    "url": "https://github.com/alvarotrigo/fullPage.js"
+  },
+  {
+    "name": "hackathon-starter",
+    "full_name": "sahat/hackathon-starter",
+    "language": "JavaScript",
+    "stars": 35216,
+    "forks": 8171,
+    "description": "A boilerplate for Node.js web applications",
+    "created_at": "2013-11-13T17:24:12Z",
+    "url": "https://github.com/sahat/hackathon-starter"
+  },
+  {
+    "name": "awesome-go",
+    "full_name": "avelino/awesome-go",
+    "language": "Go",
+    "stars": 171304,
+    "forks": 13176,
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "created_at": "2014-07-06T13:42:15Z",
+    "url": "https://github.com/avelino/awesome-go"
+  },
+  {
+    "name": "ollama",
+    "full_name": "ollama/ollama",
+    "language": "Go",
+    "stars": 170288,
+    "forks": 15872,
+    "description": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "created_at": "2023-06-26T19:39:32Z",
+    "url": "https://github.com/ollama/ollama"
+  },
+  {
+    "name": "go",
+    "full_name": "golang/go",
+    "language": "Go",
+    "stars": 133681,
+    "forks": 18964,
+    "description": "The Go programming language",
+    "created_at": "2014-08-19T04:33:40Z",
+    "url": "https://github.com/golang/go"
+  },
+  {
+    "name": "kubernetes",
+    "full_name": "kubernetes/kubernetes",
+    "language": "Go",
+    "stars": 121992,
+    "forks": 42948,
+    "description": "Production-Grade Container Scheduling and Management",
+    "created_at": "2014-06-06T22:56:04Z",
+    "url": "https://github.com/kubernetes/kubernetes"
+  },
+  {
+    "name": "frp",
+    "full_name": "fatedier/frp",
+    "language": "Go",
+    "stars": 106172,
+    "forks": 15032,
+    "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+    "created_at": "2015-12-21T15:24:59Z",
+    "url": "https://github.com/fatedier/frp"
+  },
+  {
+    "name": "gin",
+    "full_name": "gin-gonic/gin",
+    "language": "Go",
+    "stars": 88400,
+    "forks": 8588,
+    "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+    "created_at": "2014-06-16T23:57:25Z",
+    "url": "https://github.com/gin-gonic/gin"
+  },
+  {
+    "name": "hugo",
+    "full_name": "gohugoio/hugo",
+    "language": "Go",
+    "stars": 87819,
+    "forks": 8253,
+    "description": "The world’s fastest framework for building websites.",
+    "created_at": "2013-07-04T15:26:26Z",
+    "url": "https://github.com/gohugoio/hugo"
+  },
+  {
+    "name": "syncthing",
+    "full_name": "syncthing/syncthing",
+    "language": "Go",
+    "stars": 83284,
+    "forks": 5131,
+    "description": "Open Source Continuous File Synchronization",
+    "created_at": "2013-11-26T09:48:21Z",
+    "url": "https://github.com/syncthing/syncthing"
+  },
+  {
+    "name": "fzf",
+    "full_name": "junegunn/fzf",
+    "language": "Go",
+    "stars": 79883,
+    "forks": 2795,
+    "description": ":cherry_blossom: A command-line fuzzy finder",
+    "created_at": "2013-10-23T16:04:23Z",
+    "url": "https://github.com/junegunn/fzf"
+  },
+  {
+    "name": "lazygit",
+    "full_name": "jesseduffield/lazygit",
+    "language": "Go",
+    "stars": 77214,
+    "forks": 2796,
+    "description": "simple terminal UI for git commands",
+    "created_at": "2018-05-19T00:53:06Z",
+    "url": "https://github.com/jesseduffield/lazygit"
+  },
+  {
+    "name": "caddy",
+    "full_name": "caddyserver/caddy",
+    "language": "Go",
+    "stars": 71923,
+    "forks": 4706,
+    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+    "created_at": "2015-01-13T19:45:03Z",
+    "url": "https://github.com/caddyserver/caddy"
+  },
+  {
+    "name": "moby",
+    "full_name": "moby/moby",
+    "language": "Go",
+    "stars": 71513,
+    "forks": 18922,
+    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+    "created_at": "2013-01-18T18:10:57Z",
+    "url": "https://github.com/moby/moby"
+  },
+  {
+    "name": "act",
+    "full_name": "nektos/act",
+    "language": "Go",
+    "stars": 70074,
+    "forks": 1920,
+    "description": "Run your GitHub Actions locally 🚀",
+    "created_at": "2019-01-02T19:53:43Z",
+    "url": "https://github.com/nektos/act"
+  },
+  {
+    "name": "node",
+    "full_name": "base/node",
+    "language": "Go",
+    "stars": 68605,
+    "forks": 3228,
+    "description": "Everything required to run your own Base node",
+    "created_at": "2023-02-01T13:55:02Z",
+    "url": "https://github.com/base/node"
+  },
+  {
+    "name": "prometheus",
+    "full_name": "prometheus/prometheus",
+    "language": "Go",
+    "stars": 63842,
+    "forks": 10369,
+    "description": "The Prometheus monitoring system and time series database.",
+    "created_at": "2012-11-24T11:14:12Z",
+    "url": "https://github.com/prometheus/prometheus"
+  },
+  {
+    "name": "traefik",
+    "full_name": "traefik/traefik",
+    "language": "Go",
+    "stars": 62919,
+    "forks": 5944,
+    "description": "The Cloud Native Application Proxy",
+    "created_at": "2015-09-13T19:04:02Z",
+    "url": "https://github.com/traefik/traefik"
+  },
+  {
+    "name": "minio",
+    "full_name": "minio/minio",
+    "language": "Go",
+    "stars": 60826,
+    "forks": 7442,
+    "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
+    "created_at": "2015-01-14T19:23:58Z",
+    "url": "https://github.com/minio/minio"
+  },
+  {
+    "name": "memos",
+    "full_name": "usememos/memos",
+    "language": "Go",
+    "stars": 59275,
+    "forks": 4314,
+    "description": "Open-source, self-hosted note-taking tool built for quick capture. Markdown-native, lightweight, and fully yours.",
+    "created_at": "2021-12-08T15:30:18Z",
+    "url": "https://github.com/usememos/memos"
+  },
+  {
+    "name": "mkcert",
+    "full_name": "FiloSottile/mkcert",
+    "language": "Go",
+    "stars": 58709,
+    "forks": 3089,
+    "description": "A simple zero-config tool to make locally trusted development certificates with any names you'd like.",
+    "created_at": "2018-06-25T05:33:03Z",
+    "url": "https://github.com/FiloSottile/mkcert"
+  },
+  {
+    "name": "pocketbase",
+    "full_name": "pocketbase/pocketbase",
+    "language": "Go",
+    "stars": 58027,
+    "forks": 3332,
+    "description": "Open Source realtime backend in 1 file",
+    "created_at": "2022-07-05T06:06:21Z",
+    "url": "https://github.com/pocketbase/pocketbase"
+  },
+  {
+    "name": "rclone",
+    "full_name": "rclone/rclone",
+    "language": "Go",
+    "stars": 56922,
+    "forks": 5063,
+    "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+    "created_at": "2014-03-16T16:19:57Z",
+    "url": "https://github.com/rclone/rclone"
+  },
+  {
+    "name": "gitea",
+    "full_name": "go-gitea/gitea",
+    "language": "Go",
+    "stars": 55209,
+    "forks": 6630,
+    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+    "created_at": "2016-11-01T02:13:26Z",
+    "url": "https://github.com/go-gitea/gitea"
+  },
+  {
+    "name": "dive",
+    "full_name": "wagoodman/dive",
+    "language": "Go",
+    "stars": 53855,
+    "forks": 1992,
+    "description": "A tool for exploring each layer in a docker image",
+    "created_at": "2018-05-13T15:44:01Z",
+    "url": "https://github.com/wagoodman/dive"
+  },
+  {
+    "name": "etcd",
+    "full_name": "etcd-io/etcd",
+    "language": "Go",
+    "stars": 51659,
+    "forks": 10326,
+    "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+    "created_at": "2013-07-06T21:57:21Z",
+    "url": "https://github.com/etcd-io/etcd"
+  },
+  {
+    "name": "go-ethereum",
+    "full_name": "ethereum/go-ethereum",
+    "language": "Go",
+    "stars": 51010,
+    "forks": 21896,
+    "description": "Go implementation of the Ethereum protocol",
+    "created_at": "2013-12-26T13:05:46Z",
+    "url": "https://github.com/ethereum/go-ethereum"
+  },
+  {
+    "name": "lazydocker",
+    "full_name": "jesseduffield/lazydocker",
+    "language": "Go",
+    "stars": 50839,
+    "forks": 1608,
+    "description": "The lazier way to manage everything docker",
+    "created_at": "2019-05-18T08:53:50Z",
+    "url": "https://github.com/jesseduffield/lazydocker"
+  },
+  {
+    "name": "alist",
+    "full_name": "AlistGo/alist",
+    "language": "Go",
+    "stars": 49386,
+    "forks": 7947,
+    "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+    "created_at": "2020-12-23T17:40:29Z",
+    "url": "https://github.com/AlistGo/alist"
+  },
+  {
+    "name": "terraform",
+    "full_name": "hashicorp/terraform",
+    "language": "Go",
+    "stars": 48281,
+    "forks": 10326,
+    "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+    "created_at": "2014-03-13T22:25:48Z",
+    "url": "https://github.com/hashicorp/terraform"
+  },
+  {
+    "name": "gogs",
+    "full_name": "gogs/gogs",
+    "language": "Go",
+    "stars": 47503,
+    "forks": 5055,
+    "description": "Gogs is a painless self-hosted Git service",
+    "created_at": "2014-02-12T01:57:08Z",
+    "url": "https://github.com/gogs/gogs"
+  },
+  {
+    "name": "v2ray-core",
+    "full_name": "v2ray/v2ray-core",
+    "language": "Go",
+    "stars": 46856,
+    "forks": 8856,
+    "description": "A platform for building proxies to bypass network restrictions.",
+    "created_at": "2015-09-04T11:42:53Z",
+    "url": "https://github.com/v2ray/v2ray-core"
+  },
+  {
+    "name": "nvm-windows",
+    "full_name": "coreybutler/nvm-windows",
+    "language": "Go",
+    "stars": 46160,
+    "forks": 3802,
+    "description": "A node.js version management utility for Windows. Ironically written in Go.",
+    "created_at": "2014-09-20T16:37:28Z",
+    "url": "https://github.com/coreybutler/nvm-windows"
+  },
+  {
+    "name": "LocalAI",
+    "full_name": "mudler/LocalAI",
+    "language": "Go",
+    "stars": 45913,
+    "forks": 4032,
+    "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+    "created_at": "2023-03-18T22:58:02Z",
+    "url": "https://github.com/mudler/LocalAI"
+  },
+  {
+    "name": "cli",
+    "full_name": "cli/cli",
+    "language": "Go",
+    "stars": 44129,
+    "forks": 8350,
+    "description": "GitHub’s official command line tool",
+    "created_at": "2019-10-03T15:24:53Z",
+    "url": "https://github.com/cli/cli"
+  },
+  {
+    "name": "milvus",
+    "full_name": "milvus-io/milvus",
+    "language": "Go",
+    "stars": 44045,
+    "forks": 3983,
+    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+    "created_at": "2019-09-16T06:43:43Z",
+    "url": "https://github.com/milvus-io/milvus"
+  },
+  {
+    "name": "build-web-application-with-golang",
+    "full_name": "astaxie/build-web-application-with-golang",
+    "language": "Go",
+    "stars": 43982,
+    "forks": 10501,
+    "description": "A golang ebook intro how to build a web with golang",
+    "created_at": "2012-08-02T11:49:35Z",
+    "url": "https://github.com/astaxie/build-web-application-with-golang"
+  },
+  {
+    "name": "cobra",
+    "full_name": "spf13/cobra",
+    "language": "Go",
+    "stars": 43793,
+    "forks": 3134,
+    "description": "A Commander for modern Go CLI interactions",
+    "created_at": "2013-09-03T20:40:26Z",
+    "url": "https://github.com/spf13/cobra"
+  },
+  {
+    "name": "bubbletea",
+    "full_name": "charmbracelet/bubbletea",
+    "language": "Go",
+    "stars": 41944,
+    "forks": 1199,
+    "description": "A powerful little TUI framework 🏗",
+    "created_at": "2020-01-10T21:04:03Z",
+    "url": "https://github.com/charmbracelet/bubbletea"
+  },
+  {
+    "name": "Fabric",
+    "full_name": "danielmiessler/Fabric",
+    "language": "Go",
+    "stars": 41114,
+    "forks": 4099,
+    "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+    "created_at": "2024-01-03T23:18:31Z",
+    "url": "https://github.com/danielmiessler/Fabric"
+  },
+  {
+    "name": "tidb",
+    "full_name": "pingcap/tidb",
+    "language": "Go",
+    "stars": 40036,
+    "forks": 6179,
+    "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+    "created_at": "2015-09-06T04:01:52Z",
+    "url": "https://github.com/pingcap/tidb"
+  },
+  {
+    "name": "esbuild",
+    "full_name": "evanw/esbuild",
+    "language": "Go",
+    "stars": 39870,
+    "forks": 1304,
+    "description": "An extremely fast bundler for the web",
+    "created_at": "2016-06-14T16:08:50Z",
+    "url": "https://github.com/evanw/esbuild"
+  },
+  {
+    "name": "gorm",
+    "full_name": "go-gorm/gorm",
+    "language": "Go",
+    "stars": 39726,
+    "forks": 4146,
+    "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+    "created_at": "2013-10-25T08:31:38Z",
+    "url": "https://github.com/go-gorm/gorm"
+  },
+  {
+    "name": "fiber",
+    "full_name": "gofiber/fiber",
+    "language": "Go",
+    "stars": 39657,
+    "forks": 1978,
+    "description": "⚡️ Express inspired web framework written in Go",
+    "created_at": "2020-01-16T03:59:20Z",
+    "url": "https://github.com/gofiber/fiber"
+  },
+  {
+    "name": "photoprism",
+    "full_name": "photoprism/photoprism",
+    "language": "Go",
+    "stars": 39585,
+    "forks": 2251,
+    "description": "AI-Powered Photos App for the Decentralized Web 🌈💎✨",
+    "created_at": "2018-01-27T12:00:15Z",
+    "url": "https://github.com/photoprism/photoprism"
+  },
+  {
+    "name": "istio",
+    "full_name": "istio/istio",
+    "language": "Go",
+    "stars": 38152,
+    "forks": 8299,
+    "description": "Connect, secure, control, and observe services.",
+    "created_at": "2016-11-18T23:57:21Z",
+    "url": "https://github.com/istio/istio"
+  },
+  {
+    "name": "Xray-core",
+    "full_name": "XTLS/Xray-core",
+    "language": "Go",
+    "stars": 38005,
+    "forks": 5279,
+    "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+    "created_at": "2020-11-09T11:23:10Z",
+    "url": "https://github.com/XTLS/Xray-core"
+  },
+  {
+    "name": "headscale",
+    "full_name": "juanfont/headscale",
+    "language": "Go",
+    "stars": 37878,
+    "forks": 2067,
+    "description": "An open source, self-hosted implementation of the Tailscale control server",
+    "created_at": "2020-06-21T09:21:05Z",
+    "url": "https://github.com/juanfont/headscale"
+  },
+  {
+    "name": "compose",
+    "full_name": "docker/compose",
+    "language": "Go",
+    "stars": 37328,
+    "forks": 5800,
+    "description": "Define and run multi-container applications with Docker",
+    "created_at": "2013-12-09T11:40:58Z",
+    "url": "https://github.com/docker/compose"
+  },
+  {
+    "name": "vault",
+    "full_name": "hashicorp/vault",
+    "language": "Go",
+    "stars": 35529,
+    "forks": 4659,
+    "description": "A tool for secrets management, encryption as a service, and privileged access management",
+    "created_at": "2015-02-25T00:15:59Z",
+    "url": "https://github.com/hashicorp/vault"
+  },
+  {
+    "name": "harness",
+    "full_name": "harness/harness",
+    "language": "Go",
+    "stars": 35358,
+    "forks": 3070,
+    "description": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+    "created_at": "2014-02-07T07:54:44Z",
+    "url": "https://github.com/harness/harness"
+  },
+  {
+    "name": "1Panel",
+    "full_name": "1Panel-dev/1Panel",
+    "language": "Go",
+    "stars": 35214,
+    "forks": 3127,
+    "description": "🔥 1Panel is a modern, open-source VPS control panel — and the only one with native AI agent support. Run Ollama models, deploy OpenClaw agents, and manage your entire server stack from one clean web interface.",
+    "created_at": "2022-07-19T15:44:52Z",
+    "url": "https://github.com/1Panel-dev/1Panel"
+  },
+  {
+    "name": "the-way-to-go_ZH_CN",
+    "full_name": "unknwon/the-way-to-go_ZH_CN",
+    "language": "Go",
+    "stars": 35113,
+    "forks": 8545,
+    "description": "《The Way to Go》中文译本，中文正式名《Go 入门指南》",
+    "created_at": "2013-03-24T17:18:38Z",
+    "url": "https://github.com/unknwon/the-way-to-go_ZH_CN"
+  },
+  {
+    "name": "croc",
+    "full_name": "schollz/croc",
+    "language": "Go",
+    "stars": 34781,
+    "forks": 1370,
+    "description": "Easily and securely send things from one computer to another :crocodile: :package:",
+    "created_at": "2017-10-17T15:20:18Z",
+    "url": "https://github.com/schollz/croc"
+  },
+  {
+    "name": "trivy",
+    "full_name": "aquasecurity/trivy",
+    "language": "Go",
+    "stars": 34758,
+    "forks": 329,
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "created_at": "2019-04-11T01:01:07Z",
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "name": "filebrowser",
+    "full_name": "filebrowser/filebrowser",
+    "language": "Go",
+    "stars": 34500,
+    "forks": 3818,
+    "description": "📂 Web File Browser",
+    "created_at": "2015-09-11T21:21:58Z",
+    "url": "https://github.com/filebrowser/filebrowser"
+  },
+  {
+    "name": "nps",
+    "full_name": "ehang-io/nps",
+    "language": "Go",
+    "stars": 34044,
+    "forks": 6086,
+    "description": "一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal.",
+    "created_at": "2018-11-04T13:22:51Z",
+    "url": "https://github.com/ehang-io/nps"
+  },
+  {
+    "name": "wails",
+    "full_name": "wailsapp/wails",
+    "language": "Go",
+    "stars": 33897,
+    "forks": 1667,
+    "description": "Create beautiful applications using Go",
+    "created_at": "2018-12-15T23:14:06Z",
+    "url": "https://github.com/wailsapp/wails"
+  },
+  {
+    "name": "glance",
+    "full_name": "glanceapp/glance",
+    "language": "Go",
+    "stars": 33864,
+    "forks": 1307,
+    "description": "A self-hosted dashboard that puts all your feeds in one place",
+    "created_at": "2024-04-27T18:55:38Z",
+    "url": "https://github.com/glanceapp/glance"
+  },
+  {
+    "name": "v2ray-core",
+    "full_name": "v2fly/v2ray-core",
+    "language": "Go",
+    "stars": 33836,
+    "forks": 5039,
+    "description": "A platform for building proxies to bypass network restrictions.",
+    "created_at": "2019-04-15T10:05:54Z",
+    "url": "https://github.com/v2fly/v2ray-core"
+  },
+  {
+    "name": "LeetCode-Go",
+    "full_name": "halfrost/LeetCode-Go",
+    "language": "Go",
+    "stars": 33797,
+    "forks": 5738,
+    "description": "✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% / LeetCode 题解",
+    "created_at": "2017-07-18T00:06:14Z",
+    "url": "https://github.com/halfrost/LeetCode-Go"
+  },
+  {
+    "name": "AdGuardHome",
+    "full_name": "AdguardTeam/AdGuardHome",
+    "language": "Go",
+    "stars": 33748,
+    "forks": 2321,
+    "description": "Network-wide ads & trackers blocking DNS server",
+    "created_at": "2016-07-06T10:31:47Z",
+    "url": "https://github.com/AdguardTeam/AdGuardHome"
+  },
+  {
+    "name": "CasaOS",
+    "full_name": "IceWhaleTech/CasaOS",
+    "language": "Go",
+    "stars": 33728,
+    "forks": 1902,
+    "description": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.",
+    "created_at": "2021-09-26T02:33:09Z",
+    "url": "https://github.com/IceWhaleTech/CasaOS"
+  },
+  {
+    "name": "k9s",
+    "full_name": "derailed/k9s",
+    "language": "Go",
+    "stars": 33515,
+    "forks": 2153,
+    "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
+    "created_at": "2019-01-25T18:46:02Z",
+    "url": "https://github.com/derailed/k9s"
+  },
+  {
+    "name": "restic",
+    "full_name": "restic/restic",
+    "language": "Go",
+    "stars": 33325,
+    "forks": 1745,
+    "description": "Fast, secure, efficient backup program",
+    "created_at": "2014-04-27T14:07:58Z",
+    "url": "https://github.com/restic/restic"
+  },
+  {
+    "name": "sing-box",
+    "full_name": "SagerNet/sing-box",
+    "language": "Go",
+    "stars": 33253,
+    "forks": 3916,
+    "description": "The universal proxy platform",
+    "created_at": "2022-06-30T13:27:22Z",
+    "url": "https://github.com/SagerNet/sing-box"
+  },
+  {
+    "name": "go-zero",
+    "full_name": "zeromicro/go-zero",
+    "language": "Go",
+    "stars": 32973,
+    "forks": 4293,
+    "description": "A cloud-native Go microservices framework with cli tool for productivity.",
+    "created_at": "2020-08-07T15:37:57Z",
+    "url": "https://github.com/zeromicro/go-zero"
+  },
+  {
+    "name": "k3s",
+    "full_name": "k3s-io/k3s",
+    "language": "Go",
+    "stars": 32886,
+    "forks": 2647,
+    "description": "Lightweight Kubernetes",
+    "created_at": "2018-05-31T01:37:46Z",
+    "url": "https://github.com/k3s-io/k3s"
+  },
+  {
+    "name": "beego",
+    "full_name": "beego/beego",
+    "language": "Go",
+    "stars": 32410,
+    "forks": 5593,
+    "description": "beego is an open-source, high-performance web framework for the Go programming language.",
+    "created_at": "2012-02-29T02:32:08Z",
+    "url": "https://github.com/beego/beego"
+  },
+  {
+    "name": "echo",
+    "full_name": "labstack/echo",
+    "language": "Go",
+    "stars": 32354,
+    "forks": 2319,
+    "description": "High performance, minimalist Go web framework",
+    "created_at": "2015-03-01T17:43:01Z",
+    "url": "https://github.com/labstack/echo"
+  },
+  {
+    "name": "cockroach",
+    "full_name": "cockroachdb/cockroach",
+    "language": "Go",
+    "stars": 32106,
+    "forks": 4121,
+    "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+    "created_at": "2014-02-06T00:18:47Z",
+    "url": "https://github.com/cockroachdb/cockroach"
+  },
+  {
+    "name": "seaweedfs",
+    "full_name": "seaweedfs/seaweedfs",
+    "language": "Go",
+    "stars": 31930,
+    "forks": 2800,
+    "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, and Iceberg tables, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+    "created_at": "2014-07-14T16:41:37Z",
+    "url": "https://github.com/seaweedfs/seaweedfs"
+  },
+  {
+    "name": "minikube",
+    "full_name": "kubernetes/minikube",
+    "language": "Go",
+    "stars": 31752,
+    "forks": 5207,
+    "description": "Run Kubernetes locally",
+    "created_at": "2016-04-15T22:38:35Z",
+    "url": "https://github.com/kubernetes/minikube"
+  },
+  {
+    "name": "podman",
+    "full_name": "containers/podman",
+    "language": "Go",
+    "stars": 31550,
+    "forks": 3078,
+    "description": "Podman: A tool for managing OCI containers and pods.",
+    "created_at": "2017-11-01T15:01:27Z",
+    "url": "https://github.com/containers/podman"
+  },
+  {
+    "name": "lux",
+    "full_name": "iawia002/lux",
+    "language": "Go",
+    "stars": 31300,
+    "forks": 3293,
+    "description": "👾 Fast and simple video download library and CLI tool written in Go",
+    "created_at": "2018-02-24T11:29:03Z",
+    "url": "https://github.com/iawia002/lux"
+  },
+  {
+    "name": "tailscale",
+    "full_name": "tailscale/tailscale",
+    "language": "Go",
+    "stars": 31038,
+    "forks": 2499,
+    "description": "The easiest, most secure way to use WireGuard and 2FA.",
+    "created_at": "2020-01-31T22:00:03Z",
+    "url": "https://github.com/tailscale/tailscale"
+  },
+  {
+    "name": "k6",
+    "full_name": "grafana/k6",
+    "language": "Go",
+    "stars": 30466,
+    "forks": 1527,
+    "description": "A modern load testing tool, using Go and JavaScript",
+    "created_at": "2016-03-21T15:30:24Z",
+    "url": "https://github.com/grafana/k6"
+  },
+  {
+    "name": "viper",
+    "full_name": "spf13/viper",
+    "language": "Go",
+    "stars": 30223,
+    "forks": 2102,
+    "description": "Go configuration with fangs",
+    "created_at": "2014-04-02T14:33:33Z",
+    "url": "https://github.com/spf13/viper"
+  },
+  {
+    "name": "ntfy",
+    "full_name": "binwiederhier/ntfy",
+    "language": "Go",
+    "stars": 29930,
+    "forks": 1250,
+    "description": "Send push notifications to your phone or desktop using PUT/POST",
+    "created_at": "2021-10-23T19:25:32Z",
+    "url": "https://github.com/binwiederhier/ntfy"
+  },
+  {
+    "name": "consul",
+    "full_name": "hashicorp/consul",
+    "language": "Go",
+    "stars": 29872,
+    "forks": 4580,
+    "description": "Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure.",
+    "created_at": "2013-11-04T22:15:27Z",
+    "url": "https://github.com/hashicorp/consul"
+  },
+  {
+    "name": "helm",
+    "full_name": "helm/helm",
+    "language": "Go",
+    "stars": 29764,
+    "forks": 7590,
+    "description": "The Kubernetes Package Manager",
+    "created_at": "2015-10-06T01:07:32Z",
+    "url": "https://github.com/helm/helm"
+  },
+  {
+    "name": "new-api",
+    "full_name": "QuantumNous/new-api",
+    "language": "Go",
+    "stars": 29736,
+    "forks": 6326,
+    "description": "A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs into OpenAI-compatible, Claude-compatible, or Gemini-compatible formats. A centralized gateway for personal and enterprise model management. 🍥",
+    "created_at": "2023-11-10T19:33:36Z",
+    "url": "https://github.com/QuantumNous/new-api"
+  },
+  {
+    "name": "CLIProxyAPI",
+    "full_name": "router-for-me/CLIProxyAPI",
+    "language": "Go",
+    "stars": 29698,
+    "forks": 4937,
+    "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini 3.1 Pro, GPT 5.5, Claude model through API",
+    "created_at": "2025-07-01T19:43:27Z",
+    "url": "https://github.com/router-for-me/CLIProxyAPI"
+  },
+  {
+    "name": "github-mcp-server",
+    "full_name": "github/github-mcp-server",
+    "language": "Go",
+    "stars": 29354,
+    "forks": 4087,
+    "description": "GitHub's official MCP Server",
+    "created_at": "2025-03-04T16:42:04Z",
+    "url": "https://github.com/github/github-mcp-server"
+  },
+  {
+    "name": "picoclaw",
+    "full_name": "sipeed/picoclaw",
+    "language": "Go",
+    "stars": 28609,
+    "forks": 4091,
+    "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
+    "created_at": "2026-02-04T12:32:35Z",
+    "url": "https://github.com/sipeed/picoclaw"
+  },
+  {
+    "name": "colima",
+    "full_name": "abiosoft/colima",
+    "language": "Go",
+    "stars": 28550,
+    "forks": 569,
+    "description": "Container runtimes on macOS (and Linux) with minimal setup",
+    "created_at": "2021-09-04T09:52:22Z",
+    "url": "https://github.com/abiosoft/colima"
+  },
+  {
+    "name": "opentofu",
+    "full_name": "opentofu/opentofu",
+    "language": "Go",
+    "stars": 28511,
+    "forks": 1221,
+    "description": "OpenTofu lets you declaratively manage your cloud infrastructure.",
+    "created_at": "2023-08-16T20:01:36Z",
+    "url": "https://github.com/opentofu/opentofu"
+  },
+  {
+    "name": "micro",
+    "full_name": "micro-editor/micro",
+    "language": "Go",
+    "stars": 28504,
+    "forks": 1305,
+    "description": "A modern and intuitive terminal-based text editor",
+    "created_at": "2016-03-11T02:06:28Z",
+    "url": "https://github.com/micro-editor/micro"
+  },
+  {
+    "name": "harbor",
+    "full_name": "goharbor/harbor",
+    "language": "Go",
+    "stars": 28382,
+    "forks": 5207,
+    "description": "An open source trusted cloud native registry project that stores, signs, and scans content.",
+    "created_at": "2016-01-28T21:10:28Z",
+    "url": "https://github.com/goharbor/harbor"
+  },
+  {
+    "name": "fyne",
+    "full_name": "fyne-io/fyne",
+    "language": "Go",
+    "stars": 28197,
+    "forks": 1524,
+    "description": "Cross platform GUI toolkit in Go inspired by Material Design",
+    "created_at": "2018-02-04T22:07:16Z",
+    "url": "https://github.com/fyne-io/fyne"
+  },
+  {
+    "name": "nuclei",
+    "full_name": "projectdiscovery/nuclei",
+    "language": "Go",
+    "stars": 28138,
+    "forks": 3375,
+    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+    "created_at": "2020-04-03T18:47:11Z",
+    "url": "https://github.com/projectdiscovery/nuclei"
+  },
+  {
+    "name": "loki",
+    "full_name": "grafana/loki",
+    "language": "Go",
+    "stars": 28114,
+    "forks": 3979,
+    "description": "Like Prometheus, but for logs.",
+    "created_at": "2018-04-16T09:22:48Z",
+    "url": "https://github.com/grafana/loki"
+  },
+  {
+    "name": "claw-code",
+    "full_name": "ultraworkers/claw-code",
+    "language": "Rust",
+    "stars": 189166,
+    "forks": 109482,
+    "description": "The repo is finally unlocked. enjoy the party! The fastest repo in history to surpass 100K stars ⭐. Join Discord: https://discord.gg/5TUQKqFWd Built in Rust using oh-my-codex.",
+    "created_at": "2026-03-31T08:58:08Z",
+    "url": "https://github.com/ultraworkers/claw-code"
+  },
+  {
+    "name": "rustdesk",
+    "full_name": "rustdesk/rustdesk",
+    "language": "Rust",
+    "stars": 113139,
+    "forks": 16973,
+    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+    "created_at": "2020-09-28T15:36:08Z",
+    "url": "https://github.com/rustdesk/rustdesk"
+  },
+  {
+    "name": "rust",
+    "full_name": "rust-lang/rust",
+    "language": "Rust",
+    "stars": 112421,
+    "forks": 14837,
+    "description": "Empowering everyone to build reliable and efficient software.",
+    "created_at": "2010-06-16T20:39:03Z",
+    "url": "https://github.com/rust-lang/rust"
+  },
+  {
+    "name": "deno",
+    "full_name": "denoland/deno",
+    "language": "Rust",
+    "stars": 106568,
+    "forks": 6038,
+    "description": "A modern runtime for JavaScript and TypeScript.",
+    "created_at": "2018-05-15T01:34:26Z",
+    "url": "https://github.com/denoland/deno"
+  },
+  {
+    "name": "tauri",
+    "full_name": "tauri-apps/tauri",
+    "language": "Rust",
+    "stars": 105993,
+    "forks": 3562,
+    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+    "created_at": "2019-07-13T09:09:37Z",
+    "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+    "name": "uv",
+    "full_name": "astral-sh/uv",
+    "language": "Rust",
+    "stars": 84128,
+    "forks": 3009,
+    "description": "An extremely fast Python package and project manager, written in Rust.",
+    "created_at": "2023-10-02T20:24:11Z",
+    "url": "https://github.com/astral-sh/uv"
+  },
+  {
+    "name": "zed",
+    "full_name": "zed-industries/zed",
+    "language": "Rust",
+    "stars": 80023,
+    "forks": 8055,
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "created_at": "2021-02-20T03:01:06Z",
+    "url": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "codex",
+    "full_name": "openai/codex",
+    "language": "Rust",
+    "stars": 78806,
+    "forks": 11264,
+    "description": "Lightweight coding agent that runs in your terminal",
+    "created_at": "2025-04-13T05:37:54Z",
+    "url": "https://github.com/openai/codex"
+  },
+  {
+    "name": "union",
+    "full_name": "unionlabs/union",
+    "language": "Rust",
+    "stars": 74120,
+    "forks": 3895,
+    "description": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
+    "created_at": "2023-05-16T22:33:39Z",
+    "url": "https://github.com/unionlabs/union"
+  },
+  {
+    "name": "alacritty",
+    "full_name": "alacritty/alacritty",
+    "language": "Rust",
+    "stars": 63737,
+    "forks": 3434,
+    "description": "A cross-platform, OpenGL terminal emulator.",
+    "created_at": "2016-02-18T05:02:30Z",
+    "url": "https://github.com/alacritty/alacritty"
+  },
+  {
+    "name": "ripgrep",
+    "full_name": "BurntSushi/ripgrep",
+    "language": "Rust",
+    "stars": 63093,
+    "forks": 2529,
+    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+    "created_at": "2016-03-11T02:02:33Z",
+    "url": "https://github.com/BurntSushi/ripgrep"
+  },
+  {
+    "name": "rustlings",
+    "full_name": "rust-lang/rustlings",
+    "language": "Rust",
+    "stars": 62650,
+    "forks": 11180,
+    "description": ":crab: Small exercises to get you used to reading and writing Rust code!",
+    "created_at": "2015-09-15T02:25:18Z",
+    "url": "https://github.com/rust-lang/rustlings"
+  },
+  {
+    "name": "sway",
+    "full_name": "FuelLabs/sway",
+    "language": "Rust",
+    "stars": 61742,
+    "forks": 5423,
+    "description": "🌴 Empowering everyone to build reliable and efficient smart contracts.",
+    "created_at": "2021-01-19T20:54:33Z",
+    "url": "https://github.com/FuelLabs/sway"
+  },
+  {
+    "name": "vaultwarden",
+    "full_name": "dani-garcia/vaultwarden",
+    "language": "Rust",
+    "stars": 59467,
+    "forks": 2743,
+    "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+    "created_at": "2018-02-17T22:40:20Z",
+    "url": "https://github.com/dani-garcia/vaultwarden"
+  },
+  {
+    "name": "bat",
+    "full_name": "sharkdp/bat",
+    "language": "Rust",
+    "stars": 58608,
+    "forks": 1541,
+    "description": "A cat(1) clone with wings.",
+    "created_at": "2018-04-21T10:52:23Z",
+    "url": "https://github.com/sharkdp/bat"
+  },
+  {
+    "name": "meilisearch",
+    "full_name": "meilisearch/meilisearch",
+    "language": "Rust",
+    "stars": 57352,
+    "forks": 2530,
+    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+    "created_at": "2018-04-23T11:45:28Z",
+    "url": "https://github.com/meilisearch/meilisearch"
+  },
+  {
+    "name": "fuel-core",
+    "full_name": "FuelLabs/fuel-core",
+    "language": "Rust",
+    "stars": 57121,
+    "forks": 2862,
+    "description": "Rust full node implementation of the Fuel v2 protocol.",
+    "created_at": "2020-08-27T21:12:14Z",
+    "url": "https://github.com/FuelLabs/fuel-core"
+  },
+  {
+    "name": "awesome-rust",
+    "full_name": "rust-unofficial/awesome-rust",
+    "language": "Rust",
+    "stars": 57005,
+    "forks": 3319,
+    "description": "A curated list of Rust code and resources.",
+    "created_at": "2014-07-17T10:45:10Z",
+    "url": "https://github.com/rust-unofficial/awesome-rust"
+  },
+  {
+    "name": "starship",
+    "full_name": "starship/starship",
+    "language": "Rust",
+    "stars": 56995,
+    "forks": 2498,
+    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+    "created_at": "2019-04-02T03:23:12Z",
+    "url": "https://github.com/starship/starship"
+  },
+  {
+    "name": "cc-switch",
+    "full_name": "farion1231/cc-switch",
+    "language": "Rust",
+    "stars": 55313,
+    "forks": 3604,
+    "description": "A cross-platform desktop All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI.",
+    "created_at": "2025-08-04T14:16:16Z",
+    "url": "https://github.com/farion1231/cc-switch"
+  },
+  {
+    "name": "ChatGPT",
+    "full_name": "lencx/ChatGPT",
+    "language": "Rust",
+    "stars": 54367,
+    "forks": 6174,
+    "description": "🔮 ChatGPT Desktop Application (Mac, Windows and Linux)",
+    "created_at": "2022-12-07T09:43:02Z",
+    "url": "https://github.com/lencx/ChatGPT"
+  },
+  {
+    "name": "typst",
+    "full_name": "typst/typst",
+    "language": "Rust",
+    "stars": 53167,
+    "forks": 1554,
+    "description": "A markup-based typesetting system that is powerful and easy to learn.",
+    "created_at": "2019-09-24T21:41:56Z",
+    "url": "https://github.com/typst/typst"
+  },
+  {
+    "name": "RuView",
+    "full_name": "ruvnet/RuView",
+    "language": "Rust",
+    "stars": 50705,
+    "forks": 6700,
+    "description": "π RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video. ",
+    "created_at": "2025-06-07T04:32:30Z",
+    "url": "https://github.com/ruvnet/RuView"
+  },
+  {
+    "name": "Pake",
+    "full_name": "tw93/Pake",
+    "language": "Rust",
+    "stars": 48227,
+    "forks": 9653,
+    "description": "🤱🏻 Turn any webpage into a desktop app with one command.",
+    "created_at": "2022-10-14T09:32:57Z",
+    "url": "https://github.com/tw93/Pake"
+  },
+  {
+    "name": "ruff",
+    "full_name": "astral-sh/ruff",
+    "language": "Rust",
+    "stars": 47295,
+    "forks": 2032,
+    "description": "An extremely fast Python linter and code formatter, written in Rust.",
+    "created_at": "2022-08-09T17:17:44Z",
+    "url": "https://github.com/astral-sh/ruff"
+  },
+  {
+    "name": "bevy",
+    "full_name": "bevyengine/bevy",
+    "language": "Rust",
+    "stars": 45801,
+    "forks": 4533,
+    "description": "A refreshingly simple data-driven game engine built in Rust",
+    "created_at": "2020-01-18T21:13:55Z",
+    "url": "https://github.com/bevyengine/bevy"
+  },
+  {
+    "name": "helix",
+    "full_name": "helix-editor/helix",
+    "language": "Rust",
+    "stars": 44164,
+    "forks": 3438,
+    "description": "A post-modern modal text editor.",
+    "created_at": "2020-06-01T04:26:56Z",
+    "url": "https://github.com/helix-editor/helix"
+  },
+  {
+    "name": "goose",
+    "full_name": "aaif-goose/goose",
+    "language": "Rust",
+    "stars": 43513,
+    "forks": 4442,
+    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+    "created_at": "2024-08-23T19:03:36Z",
+    "url": "https://github.com/aaif-goose/goose"
+  },
+  {
+    "name": "fuels-rs",
+    "full_name": "FuelLabs/fuels-rs",
+    "language": "Rust",
+    "stars": 43237,
+    "forks": 1360,
+    "description": "Fuel Network Rust SDK",
+    "created_at": "2021-10-31T22:33:54Z",
+    "url": "https://github.com/FuelLabs/fuels-rs"
+  },
+  {
+    "name": "fd",
+    "full_name": "sharkdp/fd",
+    "language": "Rust",
+    "stars": 42744,
+    "forks": 1054,
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "created_at": "2017-05-09T21:27:10Z",
+    "url": "https://github.com/sharkdp/fd"
+  },
+  {
+    "name": "hyperswitch",
+    "full_name": "juspay/hyperswitch",
+    "language": "Rust",
+    "stars": 42562,
+    "forks": 4607,
+    "description": "An open source payments switch written in Rust to make payments fast, reliable and affordable",
+    "created_at": "2022-10-17T11:18:28Z",
+    "url": "https://github.com/juspay/hyperswitch"
+  },
+  {
+    "name": "warp",
+    "full_name": "warpdotdev/warp",
+    "language": "Rust",
+    "stars": 39694,
+    "forks": 2196,
+    "description": "Warp is an agentic development environment, born out of the terminal.",
+    "created_at": "2021-07-08T18:48:08Z",
+    "url": "https://github.com/warpdotdev/warp"
+  },
+  {
+    "name": "nushell",
+    "full_name": "nushell/nushell",
+    "language": "Rust",
+    "stars": 39237,
+    "forks": 2114,
+    "description": "A new type of shell",
+    "created_at": "2019-05-10T16:59:42Z",
+    "url": "https://github.com/nushell/nushell"
+  },
+  {
+    "name": "polars",
+    "full_name": "pola-rs/polars",
+    "language": "Rust",
+    "stars": 38331,
+    "forks": 2792,
+    "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+    "created_at": "2020-05-13T19:45:33Z",
+    "url": "https://github.com/pola-rs/polars"
+  },
+  {
+    "name": "lapce",
+    "full_name": "lapce/lapce",
+    "language": "Rust",
+    "stars": 38325,
+    "forks": 1264,
+    "description": "Lightning-fast and Powerful Code Editor written in Rust",
+    "created_at": "2018-02-06T08:41:06Z",
+    "url": "https://github.com/lapce/lapce"
+  },
+  {
+    "name": "rtk",
+    "full_name": "rtk-ai/rtk",
+    "language": "Rust",
+    "stars": 38181,
+    "forks": 2317,
+    "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+    "created_at": "2026-01-22T16:54:16Z",
+    "url": "https://github.com/rtk-ai/rtk"
+  },
+  {
+    "name": "spacedrive",
+    "full_name": "spacedriveapp/spacedrive",
+    "language": "Rust",
+    "stars": 37923,
+    "forks": 1276,
+    "description": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.",
+    "created_at": "2021-09-27T05:09:04Z",
+    "url": "https://github.com/spacedriveapp/spacedrive"
+  },
+  {
+    "name": "yazi",
+    "full_name": "sxyazi/yazi",
+    "language": "Rust",
+    "stars": 37202,
+    "forks": 836,
+    "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+    "created_at": "2023-07-08T11:45:55Z",
+    "url": "https://github.com/sxyazi/yazi"
+  },
+  {
+    "name": "sniffnet",
+    "full_name": "GyulyVGC/sniffnet",
+    "language": "Rust",
+    "stars": 36831,
+    "forks": 1455,
+    "description": "Comfortably monitor your Internet traffic 🕵️‍♂️",
+    "created_at": "2022-07-31T21:55:56Z",
+    "url": "https://github.com/GyulyVGC/sniffnet"
+  },
+  {
+    "name": "servo",
+    "full_name": "servo/servo",
+    "language": "Rust",
+    "stars": 36585,
+    "forks": 3605,
+    "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+    "created_at": "2012-02-08T19:07:25Z",
+    "url": "https://github.com/servo/servo"
+  },
+  {
+    "name": "zoxide",
+    "full_name": "ajeetdsouza/zoxide",
+    "language": "Rust",
+    "stars": 36167,
+    "forks": 810,
+    "description": "A smarter cd command. Supports all major shells.",
+    "created_at": "2020-03-05T13:11:40Z",
+    "url": "https://github.com/ajeetdsouza/zoxide"
+  },
+  {
+    "name": "dioxus",
+    "full_name": "DioxusLabs/dioxus",
+    "language": "Rust",
+    "stars": 35857,
+    "forks": 1641,
+    "description": "Fullstack app framework for web, desktop, and mobile.",
+    "created_at": "2021-01-15T01:57:26Z",
+    "url": "https://github.com/DioxusLabs/dioxus"
+  },
+  {
+    "name": "firecracker",
+    "full_name": "firecracker-microvm/firecracker",
+    "language": "Rust",
+    "stars": 34024,
+    "forks": 2368,
+    "description": "Secure and fast microVMs for serverless computing.",
+    "created_at": "2017-10-19T06:18:47Z",
+    "url": "https://github.com/firecracker-microvm/firecracker"
+  },
+  {
+    "name": "tabby",
+    "full_name": "TabbyML/tabby",
+    "language": "Rust",
+    "stars": 33482,
+    "forks": 1743,
+    "description": "Self-hosted AI coding assistant",
+    "created_at": "2023-03-16T09:18:01Z",
+    "url": "https://github.com/TabbyML/tabby"
+  },
+  {
+    "name": "swc",
+    "full_name": "swc-project/swc",
+    "language": "Rust",
+    "stars": 33382,
+    "forks": 1386,
+    "description": "Rust-based platform for the Web",
+    "created_at": "2017-12-22T11:40:14Z",
+    "url": "https://github.com/swc-project/swc"
+  },
+  {
+    "name": "fish-shell",
+    "full_name": "fish-shell/fish-shell",
+    "language": "Rust",
+    "stars": 33329,
+    "forks": 2285,
+    "description": "The user-friendly command line shell.",
+    "created_at": "2012-05-10T03:00:55Z",
+    "url": "https://github.com/fish-shell/fish-shell"
+  },
+  {
+    "name": "just",
+    "full_name": "casey/just",
+    "language": "Rust",
+    "stars": 33230,
+    "forks": 770,
+    "description": "🤖 Just a command runner",
+    "created_at": "2016-06-17T06:08:08Z",
+    "url": "https://github.com/casey/just"
+  },
+  {
+    "name": "comprehensive-rust",
+    "full_name": "google/comprehensive-rust",
+    "language": "Rust",
+    "stars": 32906,
+    "forks": 2005,
+    "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
+    "created_at": "2022-12-21T15:17:24Z",
+    "url": "https://github.com/google/comprehensive-rust"
+  },
+  {
+    "name": "yew",
+    "full_name": "yewstack/yew",
+    "language": "Rust",
+    "stars": 32593,
+    "forks": 1459,
+    "description": "Rust / Wasm framework for creating reliable and efficient web applications",
+    "created_at": "2017-12-16T14:19:02Z",
+    "url": "https://github.com/yewstack/yew"
+  },
+  {
+    "name": "linera-protocol",
+    "full_name": "linera-io/linera-protocol",
+    "language": "Rust",
+    "stars": 32125,
+    "forks": 2346,
+    "description": "Main repository for the Linera protocol",
+    "created_at": "2021-12-19T04:09:21Z",
+    "url": "https://github.com/linera-io/linera-protocol"
+  },
+  {
+    "name": "zellij",
+    "full_name": "zellij-org/zellij",
+    "language": "Rust",
+    "stars": 32034,
+    "forks": 1145,
+    "description": "A terminal workspace with batteries included",
+    "created_at": "2020-09-01T14:04:28Z",
+    "url": "https://github.com/zellij-org/zellij"
+  },
+  {
+    "name": "surrealdb",
+    "full_name": "surrealdb/surrealdb",
+    "language": "Rust",
+    "stars": 31971,
+    "forks": 1255,
+    "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+    "created_at": "2021-12-09T15:03:29Z",
+    "url": "https://github.com/surrealdb/surrealdb"
+  },
+  {
+    "name": "tokio",
+    "full_name": "tokio-rs/tokio",
+    "language": "Rust",
+    "stars": 31826,
+    "forks": 3023,
+    "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+    "created_at": "2016-09-09T22:31:36Z",
+    "url": "https://github.com/tokio-rs/tokio"
+  },
+  {
+    "name": "influxdb",
+    "full_name": "influxdata/influxdb",
+    "language": "Rust",
+    "stars": 31472,
+    "forks": 3702,
+    "description": "Scalable datastore for metrics, events, and real-time analytics",
+    "created_at": "2013-09-26T14:31:10Z",
+    "url": "https://github.com/influxdata/influxdb"
+  },
+  {
+    "name": "agent-browser",
+    "full_name": "vercel-labs/agent-browser",
+    "language": "Rust",
+    "stars": 30989,
+    "forks": 1899,
+    "description": "Browser automation CLI for AI agents",
+    "created_at": "2026-01-11T05:38:15Z",
+    "url": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+    "name": "qdrant",
+    "full_name": "qdrant/qdrant",
+    "language": "Rust",
+    "stars": 30847,
+    "forks": 2217,
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+    "created_at": "2020-05-30T21:37:01Z",
+    "url": "https://github.com/qdrant/qdrant"
+  },
+  {
+    "name": "zeroclaw",
+    "full_name": "zeroclaw-labs/zeroclaw",
+    "language": "Rust",
+    "stars": 30784,
+    "forks": 4499,
+    "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, ANY OS, ANY PLATFORM — deploy anywhere, swap anything 🦀",
+    "created_at": "2026-02-13T08:56:04Z",
+    "url": "https://github.com/zeroclaw-labs/zeroclaw"
+  },
+  {
+    "name": "delta",
+    "full_name": "dandavison/delta",
+    "language": "Rust",
+    "stars": 30539,
+    "forks": 520,
+    "description": "A syntax-highlighting pager for git, diff, grep, rg --json, and blame output",
+    "created_at": "2019-06-24T15:00:13Z",
+    "url": "https://github.com/dandavison/delta"
+  },
+  {
+    "name": "iced",
+    "full_name": "iced-rs/iced",
+    "language": "Rust",
+    "stars": 30344,
+    "forks": 1564,
+    "description": "A cross-platform GUI library for Rust, inspired by Elm",
+    "created_at": "2019-07-15T22:34:46Z",
+    "url": "https://github.com/iced-rs/iced"
+  },
+  {
+    "name": "rust-course",
+    "full_name": "sunface/rust-course",
+    "language": "Rust",
+    "stars": 30312,
+    "forks": 2570,
+    "description": "什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最安全的语言吧(Python无法战胜！)。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book ",
+    "created_at": "2018-08-07T05:01:21Z",
+    "url": "https://github.com/sunface/rust-course"
+  },
+  {
+    "name": "turborepo",
+    "full_name": "vercel/turborepo",
+    "language": "Rust",
+    "stars": 30272,
+    "forks": 2312,
+    "description": "Build system optimized for JavaScript and TypeScript, written in Rust",
+    "created_at": "2021-10-05T17:37:11Z",
+    "url": "https://github.com/vercel/turborepo"
+  },
+  {
+    "name": "atuin",
+    "full_name": "atuinsh/atuin",
+    "language": "Rust",
+    "stars": 29522,
+    "forks": 835,
+    "description": "✨ Making your shell magical",
+    "created_at": "2020-10-04T23:01:58Z",
+    "url": "https://github.com/atuinsh/atuin"
+  },
+  {
+    "name": "egui",
+    "full_name": "emilk/egui",
+    "language": "Rust",
+    "stars": 28896,
+    "forks": 2023,
+    "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
+    "created_at": "2019-01-13T15:39:15Z",
+    "url": "https://github.com/emilk/egui"
+  },
+  {
+    "name": "Antigravity-Manager",
+    "full_name": "lbjlaq/Antigravity-Manager",
+    "language": "Rust",
+    "stars": 28702,
+    "forks": 3134,
+    "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+    "created_at": "2025-11-26T10:47:13Z",
+    "url": "https://github.com/lbjlaq/Antigravity-Manager"
+  },
+  {
+    "name": "jj",
+    "full_name": "jj-vcs/jj",
+    "language": "Rust",
+    "stars": 28422,
+    "forks": 1021,
+    "description": "A Git-compatible VCS that is both simple and powerful",
+    "created_at": "2020-12-18T04:05:27Z",
+    "url": "https://github.com/jj-vcs/jj"
+  },
+  {
+    "name": "hyperfine",
+    "full_name": "sharkdp/hyperfine",
+    "language": "Rust",
+    "stars": 28014,
+    "forks": 478,
+    "description": "A command-line benchmarking tool",
+    "created_at": "2018-01-13T15:49:54Z",
+    "url": "https://github.com/sharkdp/hyperfine"
+  },
+  {
+    "name": "chroma",
+    "full_name": "chroma-core/chroma",
+    "language": "Rust",
+    "stars": 27696,
+    "forks": 2220,
+    "description": "Data infrastructure for AI",
+    "created_at": "2022-10-05T17:58:44Z",
+    "url": "https://github.com/chroma-core/chroma"
+  },
+  {
+    "name": "anki",
+    "full_name": "ankitects/anki",
+    "language": "Rust",
+    "stars": 27694,
+    "forks": 2935,
+    "description": "Anki is a smart spaced repetition flashcard program",
+    "created_at": "2012-12-21T08:03:31Z",
+    "url": "https://github.com/ankitects/anki"
+  },
+  {
+    "name": "mise",
+    "full_name": "jdx/mise",
+    "language": "Rust",
+    "stars": 27418,
+    "forks": 1097,
+    "description": "dev tools, env vars, task runner",
+    "created_at": "2023-01-09T14:44:21Z",
+    "url": "https://github.com/jdx/mise"
+  },
+  {
+    "name": "rustfs",
+    "full_name": "rustfs/rustfs",
+    "language": "Rust",
+    "stars": 26792,
+    "forks": 1145,
+    "description": "🚀2.3x faster than MinIO for 4KB object payloads. RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+    "created_at": "2023-11-23T13:45:10Z",
+    "url": "https://github.com/rustfs/rustfs"
+  },
+  {
+    "name": "pingora",
+    "full_name": "cloudflare/pingora",
+    "language": "Rust",
+    "stars": 26511,
+    "forks": 1635,
+    "description": "A library for building fast, reliable and evolvable network services.",
+    "created_at": "2023-05-05T20:03:08Z",
+    "url": "https://github.com/cloudflare/pingora"
+  },
+  {
+    "name": "wezterm",
+    "full_name": "wezterm/wezterm",
+    "language": "Rust",
+    "stars": 25802,
+    "forks": 1395,
+    "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+    "created_at": "2018-02-07T05:35:46Z",
+    "url": "https://github.com/wezterm/wezterm"
+  },
+  {
+    "name": "axum",
+    "full_name": "tokio-rs/axum",
+    "language": "Rust",
+    "stars": 25760,
+    "forks": 1372,
+    "description": "HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity",
+    "created_at": "2021-05-30T09:22:25Z",
+    "url": "https://github.com/tokio-rs/axum"
+  },
+  {
+    "name": "Rocket",
+    "full_name": "rwf2/Rocket",
+    "language": "Rust",
+    "stars": 25731,
+    "forks": 1646,
+    "description": "A web framework for Rust.",
+    "created_at": "2016-03-18T02:50:18Z",
+    "url": "https://github.com/rwf2/Rocket"
+  },
+  {
+    "name": "Rust",
+    "full_name": "TheAlgorithms/Rust",
+    "language": "Rust",
+    "stars": 25718,
+    "forks": 2554,
+    "description": " All Algorithms implemented in Rust ",
+    "created_at": "2018-09-13T13:29:27Z",
+    "url": "https://github.com/TheAlgorithms/Rust"
+  },
+  {
+    "name": "vibe-kanban",
+    "full_name": "BloopAI/vibe-kanban",
+    "language": "Rust",
+    "stars": 25669,
+    "forks": 2612,
+    "description": "Get 10X more out of Claude Code, Codex or any coding agent",
+    "created_at": "2025-06-14T19:10:21Z",
+    "url": "https://github.com/BloopAI/vibe-kanban"
+  },
+  {
+    "name": "cli",
+    "full_name": "googleworkspace/cli",
+    "language": "Rust",
+    "stars": 25536,
+    "forks": 1311,
+    "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
+    "created_at": "2026-03-02T19:46:06Z",
+    "url": "https://github.com/googleworkspace/cli"
+  },
+  {
+    "name": "Graphite",
+    "full_name": "GraphiteEditor/Graphite",
+    "language": "Rust",
+    "stars": 25387,
+    "forks": 1161,
+    "description": "Open source comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing",
+    "created_at": "2020-04-26T07:29:29Z",
+    "url": "https://github.com/GraphiteEditor/Graphite"
+  },
+  {
+    "name": "fhevm",
+    "full_name": "zama-ai/fhevm",
+    "language": "Rust",
+    "stars": 25341,
+    "forks": 2047,
+    "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
+    "created_at": "2025-05-02T10:48:20Z",
+    "url": "https://github.com/zama-ai/fhevm"
+  },
+  {
+    "name": "fnm",
+    "full_name": "Schniz/fnm",
+    "language": "Rust",
+    "stars": 25314,
+    "forks": 623,
+    "description": "🚀 Fast and simple Node.js version manager, built in Rust",
+    "created_at": "2019-01-16T13:32:14Z",
+    "url": "https://github.com/Schniz/fnm"
+  },
+  {
+    "name": "difftastic",
+    "full_name": "Wilfred/difftastic",
+    "language": "Rust",
+    "stars": 25166,
+    "forks": 469,
+    "description": "a structural diff that understands syntax 🟥🟩",
+    "created_at": "2018-12-18T11:19:45Z",
+    "url": "https://github.com/Wilfred/difftastic"
+  },
+  {
+    "name": "tree-sitter",
+    "full_name": "tree-sitter/tree-sitter",
+    "language": "Rust",
+    "stars": 25070,
+    "forks": 2605,
+    "description": "An incremental parsing system for programming tools",
+    "created_at": "2013-11-06T06:16:00Z",
+    "url": "https://github.com/tree-sitter/tree-sitter"
+  },
+  {
+    "name": "llmfit",
+    "full_name": "AlexsJones/llmfit",
+    "language": "Rust",
+    "stars": 24836,
+    "forks": 1476,
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "created_at": "2026-02-15T16:11:31Z",
+    "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "name": "SpacetimeDB",
+    "full_name": "clockworklabs/SpacetimeDB",
+    "language": "Rust",
+    "stars": 24613,
+    "forks": 1009,
+    "description": "Development at the speed of light",
+    "created_at": "2023-06-17T07:28:29Z",
+    "url": "https://github.com/clockworklabs/SpacetimeDB"
+  },
+  {
+    "name": "actix-web",
+    "full_name": "actix/actix-web",
+    "language": "Rust",
+    "stars": 24591,
+    "forks": 1877,
+    "description": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust.",
+    "created_at": "2017-09-30T15:30:02Z",
+    "url": "https://github.com/actix/actix-web"
+  },
+  {
+    "name": "biome",
+    "full_name": "biomejs/biome",
+    "language": "Rust",
+    "stars": 24496,
+    "forks": 980,
+    "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+    "created_at": "2023-07-27T20:30:22Z",
+    "url": "https://github.com/biomejs/biome"
+  },
+  {
+    "name": "exa",
+    "full_name": "ogham/exa",
+    "language": "Rust",
+    "stars": 24442,
+    "forks": 658,
+    "description": "A modern replacement for ‘ls’.",
+    "created_at": "2014-05-22T12:45:16Z",
+    "url": "https://github.com/ogham/exa"
+  },
+  {
+    "name": "tools",
+    "full_name": "rome/tools",
+    "language": "Rust",
+    "stars": 23451,
+    "forks": 646,
+    "description": "Unified developer tools for JavaScript, TypeScript, and the web",
+    "created_at": "2020-02-20T05:57:33Z",
+    "url": "https://github.com/rome/tools"
+  },
+  {
+    "name": "niri",
+    "full_name": "niri-wm/niri",
+    "language": "Rust",
+    "stars": 23439,
+    "forks": 852,
+    "description": "A scrollable-tiling Wayland compositor.",
+    "created_at": "2023-08-10T10:53:14Z",
+    "url": "https://github.com/niri-wm/niri"
+  },
+  {
+    "name": "coreutils",
+    "full_name": "uutils/coreutils",
+    "language": "Rust",
+    "stars": 23179,
+    "forks": 1838,
+    "description": "Cross-platform Rust rewrite of the GNU coreutils",
+    "created_at": "2013-08-02T16:22:56Z",
+    "url": "https://github.com/uutils/coreutils"
+  }
+]
