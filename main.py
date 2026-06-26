@@ -1,8 +1,8 @@
 import time
-from extract import extract
-from transform import transform
-from load import load
-from visualize import visualize
+from etl.extract import extract
+from etl.transform import transform
+from etl.load import load
+from etl.visualize import visualize
 
 def main():
     start = time.time()

@@ -1,2 +1,25 @@
+# .gitignore
+
+# Secrets
 .env
+
+# Données générées par le pipeline
+data/
+output/
+*.json
+*.csv
+*.db
+
+# Logs Airflow
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
 .venv/
+dist/
+build/
+
+# Docker
+.docker/

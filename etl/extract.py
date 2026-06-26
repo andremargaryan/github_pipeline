@@ -2,11 +2,15 @@ import requests
 import json
 import os
 import time
+from datetime import datetime, timedelta
 from dotenv import load_dotenv
 
 # Charger le token depuis .env
 load_dotenv()
 TOKEN = os.getenv("GITHUB_TOKEN")
+
+# Dossier des artefacts (monté sur /opt/airflow/data dans Airflow ; CWD en local)
+DATA_DIR = os.getenv("DATA_DIR", ".")
 
 HEADERS = {
     "Authorization": f"token {TOKEN}",
@@ -15,21 +19,22 @@ HEADERS = {
 
 LANGUAGES = ["Python", "JavaScript", "Go", "Rust"]
 
-def fetch_repos(language, max_pages=3):
-    """Récupère les repos les plus étoilés pour un langage donné."""
+def fetch_repos(language, since, max_pages=3):
+    """Récupère les repos populaires actifs (pushés) depuis `since` pour un langage."""
     repos = []
-    
+
     for page in range(1, max_pages + 1):
         url = "https://api.github.com/search/repositories"
         params = {
-            "q": f"stars:>1000 language:{language}",
+            # Repos populaires ayant été poussés depuis `since` (activité de la semaine)
+            "q": f"language:{language} pushed:>={since} stars:>500",
             "sort": "stars",
             "order": "desc",
             "per_page": 30,
             "page": page
         }
-        
-        print(f"  Fetching {language} — page {page}...")
+
+        print(f"  Fetching {language} (pushed>={since}) — page {page}...")
         
         response = requests.get(url, headers=HEADERS, params=params)
         
@@ -69,21 +74,30 @@ def fetch_repos(language, max_pages=3):
     return repos
 
 
-def extract():
-    """Fonction principale : extrait tous les repos et sauvegarde en JSON."""
+def extract(since=None):
+    """Extrait les repos actifs de la fenêtre temporelle et sauvegarde en JSON.
+
+    `since` (YYYY-MM-DD) est fourni par Airflow (data_interval_start) pour rendre
+    chaque run reproductible. À défaut : fenêtre des 7 derniers jours.
+    """
+    if since is None:
+        since = (datetime.utcnow() - timedelta(days=7)).strftime("%Y-%m-%d")
+
     all_repos = []
-    
+
     for language in LANGUAGES:
-        print(f"\nExtraction : {language}")
-        repos = fetch_repos(language)
+        print(f"\nExtraction : {language} (depuis {since})")
+        repos = fetch_repos(language, since)
         all_repos.extend(repos)
         print(f"  {len(repos)} repos récupérés")
     
     # Sauvegarder en JSON brut
-    with open("raw_data.json", "w", encoding="utf-8") as f:
+    os.makedirs(DATA_DIR, exist_ok=True)
+    raw_path = os.path.join(DATA_DIR, "raw_data.json")
+    with open(raw_path, "w", encoding="utf-8") as f:
         json.dump(all_repos, f, indent=2, ensure_ascii=False)
-    
-    print(f"\nTerminé ! {len(all_repos)} repos sauvegardés dans raw_data.json")
+
+    print(f"\nTerminé ! {len(all_repos)} repos sauvegardés dans {raw_path}")
     return all_repos
 
 

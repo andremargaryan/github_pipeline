@@ -1,6 +1,10 @@
+import os
 import pandas as pd
 import json
 from datetime import datetime
+
+# Dossier des artefacts (monté sur /opt/airflow/data dans Airflow ; CWD en local)
+DATA_DIR = os.getenv("DATA_DIR", ".")
 
 def transform():
     """Charge, nettoie et enrichit les données brutes."""
@@ -8,7 +12,8 @@ def transform():
     # 1. Charger le JSON dans un DataFrame
     print("Chargement du fichier raw_data.json...")
     
-    with open("raw_data.json", "r", encoding="utf-8") as f:
+    raw_path = os.path.join(DATA_DIR, "raw_data.json")
+    with open(raw_path, "r", encoding="utf-8") as f:
         data = json.load(f)
     
     df = pd.DataFrame(data)
@@ -79,8 +84,10 @@ def transform():
     df = df.sort_values("stars", ascending=False).reset_index(drop=True)
 
     # 7. Exporter en CSV
-    df.to_csv("clean_data.csv", index=False, encoding="utf-8")
-    print(f"\nTerminé ! {len(df)} repos propres sauvegardés dans clean_data.csv")
+    os.makedirs(DATA_DIR, exist_ok=True)
+    clean_path = os.path.join(DATA_DIR, "clean_data.csv")
+    df.to_csv(clean_path, index=False, encoding="utf-8")
+    print(f"\nTerminé ! {len(df)} repos propres sauvegardés dans {clean_path}")
     
     # Aperçu rapide
     print("\nAperçu des 5 premiers repos :")

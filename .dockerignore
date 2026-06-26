@@ -1,0 +1,12 @@
+# Garde le contexte de build léger (le Dockerfile n'a besoin que de requirements-etl.txt)
+.git
+.venv
+logs/
+data/
+output/
+__pycache__/
+*.py[cod]
+*.db
+*.json
+*.csv
+.env

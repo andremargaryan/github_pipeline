@@ -1,0 +1,26 @@
+# requirements.txt — dépendances du projet ETL
+# Installez avec : pip install -r requirements.txt
+
+# Airflow (le provider HTTP inclut les hooks REST)
+apache-airflow==2.9.2
+apache-airflow-providers-http==4.10.0
+apache-airflow-providers-celery==3.6.0
+
+# Extraction GitHub
+requests==2.32.3
+PyGithub==2.3.0           # client Python officiel pour l'API GitHub
+
+# Transformation & analyse
+pandas==2.2.2
+numpy==1.26.4
+
+# Visualisation
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Base de données
+SQLAlchemy==2.0.30        # ORM (Airflow l'utilise aussi)
+
+# Utilitaires
+python-dotenv==1.0.1      # lecture du .env en local
+tenacity==8.3.0           # retry avancé si besoin hors Airflow
